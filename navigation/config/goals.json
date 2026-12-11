@@ -1,0 +1,35 @@
+[
+  {
+    "number": 1,
+    "region": "Southwest passage",
+    "map_x_m": -4.0,
+    "map_y_m": -2.7,
+    "yaw_rad": 3.141592653589793,
+    "min_goal_clearance_m": 0.7881868657594094,
+    "grid_path_length_m": 5.11837661840735,
+    "min_path_cell_clearance_m": 0.46464466094067264,
+    "wall_timeout_s": 120
+  },
+  {
+    "number": 2,
+    "region": "Northeast room",
+    "map_x_m": 5.65,
+    "map_y_m": 0.0,
+    "yaw_rad": 1.5707963267948966,
+    "min_goal_clearance_m": 0.6090072590093467,
+    "grid_path_length_m": 13.501828996322965,
+    "min_path_cell_clearance_m": 0.36464466094067266,
+    "wall_timeout_s": 180
+  },
+  {
+    "number": 3,
+    "region": "Northwest room",
+    "map_x_m": -5.65,
+    "map_y_m": 0.05,
+    "yaw_rad": 1.5707963267948966,
+    "min_goal_clearance_m": 0.6182603911961818,
+    "grid_path_length_m": 20.340306627408033,
+    "min_path_cell_clearance_m": 0.36464466094067266,
+    "wall_timeout_s": 240
+  }
+]

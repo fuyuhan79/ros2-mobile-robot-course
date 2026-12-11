@@ -1,0 +1,81 @@
+# ROS 2 移动机器人课程项目
+
+我在 Ubuntu 22.04、ROS 2 Humble 和 Gazebo Fortress 中做了两组实验。一组在蓝线赛道上测试遮挡和停帧后的停车与恢复。另一组手动采集激光建立地图，再用这张地图定位和导航。双海龟画心形的脚本放在 `turtlesim`。
+
+| 目录 | 内容 |
+| --- | --- |
+| [navigation](navigation) | ROS 2 功能包、本人地图、AMCL/Nav2 配置、目标及实测记录 |
+| [vision](vision) | 循迹控制功能包、停帧与遮挡曲线、六次故障恢复整圈结果 |
+| [turtlesim](turtlesim) | 双海龟心形绘制脚本 |
+
+## 实测结果
+
+| 项目 | 结果 |
+| --- | --- |
+| Nav2 西南通道 | 地图坐标系终点位置误差 0.113 m，航向误差 8.82° |
+| Nav2 东北房间 | 地图坐标系终点位置误差 0.118 m，航向误差 8.64° |
+| Nav2 西北房间 | 地图坐标系终点位置误差 0.069 m，航向误差 9.14° |
+| 视觉循迹故障恢复 | 灰度遮挡和停帧各通过 3 次，每次恢复后均完成整圈 |
+
+三个导航目标各自的达标轮次和失败尝试见[导航结果表](navigation/results/results.csv)，循迹的停车与恢复时间见[六轮实测记录](vision/results/故障后整圈结果说明.md)。
+
+![SLAM 地图北墙修正前后对照](navigation/results/slam_north_wall_before_after.png)
+
+## 激光建图与自主导航
+
+`navigation/src/nav_car` 基于课程共享 `ros2_ws8` 的 Fortress 版车辆和场景，随源码保留许可证。`navigation/src/course_navigation` 包含本次实验使用的启动入口与速度仲裁。将 `navigation` 作为工作区根目录，在已安装 Humble、Nav2 和 SLAM Toolbox 的 Ubuntu 环境构建：
+
+```bash
+cd navigation
+source /opt/ros/humble/setup.bash
+colcon build --base-paths src --symlink-install --packages-select nav_car course_navigation
+source install/local_setup.bash
+ros2 run course_navigation workspace_check
+```
+
+建图时运行 `ros2 launch course_navigation mapping.launch.py`。另开终端，加载 Humble 和此工作区环境，使用已安装的 `teleop_twist_keyboard` 探索场景：
+
+```bash
+ros2 run teleop_twist_keyboard teleop_twist_keyboard --ros-args \
+  -r __node:=slam_keyboard -r cmd_vel:=/cmd_vel_manual -p speed:=0.18 -p turn:=0.28
+```
+
+原地图北墙有缺口，我检查了已保存的扫描与栅格索引，用原扫描和位姿图重栅格化后恢复墙线。图中是修正前后的对照，完整地图见[最终建图截图](navigation/results/slam_final_rviz.png)。
+
+定位时先结束建图，再运行 `sim_preflight.launch.py`。另开终端，加载同一个工作区与仿真环境，从 `navigation` 目录启动定位：
+
+```bash
+ros2 launch nav2_bringup localization_launch.py \
+  map:="$PWD/config/final_map_loader/map.yaml" \
+  params_file:="$PWD/config/localization_retry.yaml" \
+  use_sim_time:=true use_composition:=False autostart:=true
+```
+
+本人地图使用 [`final_map_loader/map.yaml`](navigation/config/final_map_loader/map.yaml) 加载，`free_thresh` 取 `0.196`，使 PGM 中的未知格保留原义。按实际出生点初始化 AMCL，确认地图与激光对齐后，再运行：
+
+```bash
+ros2 launch course_navigation nav2_velocity_route.launch.py \
+  params_file:="$PWD/config/navigation_rotate_to_heading.yaml" autostart:=true
+```
+
+各启动文件的作用见 [course_navigation 说明](navigation/src/course_navigation/README.md)。参数和重试过程见[导航记录](navigation/results/parameter_notes.md)。历史复跑说明中的绝对路径对应原虚拟机。
+
+验证导航时，先退出键盘控制，确认 AMCL 已完成初始定位、速度仲裁处于 `manual`，再在加载环境的终端从 `navigation` 目录运行以下命令：
+
+```bash
+batch=$(mktemp -d)
+cp config/goals.json "$batch/"
+python3 tools/run_goal.py "$batch" 0 --attempt smoke
+```
+
+目标编号 `0` 检查 Nav2 接口，预检结果写入 `$batch/preflight_smoke.json`。预检通过后，将 `0` 改为 `1` 可测试西南通道目标，结果写入 `$batch/smoke_goal1/result.json`。此命令使用上方的导航配置进行单目标核验。原实验的控制器切换及东北段重试起点见[导航记录](navigation/results/parameter_notes.md)。
+
+三个目标各有一次达标实测。西南段使用 DWB，东北段初次定位失稳后取消停车，调整控制器与 AMCL 参数后完成东北和西北段。目标、各次尝试及终点误差见[结果表](navigation/results/results.csv)，最后一段见 [RViz 截图](navigation/results/rviz.png)。
+
+## 视觉循迹与故障恢复
+
+[`trackroad`](vision/src/trackroad) 基于课程 `ros2_ws7` 源码，增加接收超时保护、蓝线证据评分、速度协调和恢复斜坡。功能包在原循迹仿真工作区运行，所需场景、相机桥接与故障转发由原实验环境提供。六次故障恢复整圈的条件、指标与结果见[实测记录](vision/results/故障后整圈结果说明.md)。
+
+## 双海龟绘制
+
+加载 Humble 环境后，在一个终端运行 `ros2 run turtlesim turtlesim_node`，另一个终端执行 `python3 turtlesim/draw_heart.py`。脚本分别读取左右海龟位姿并发布速度，两侧均达到末点阈值后输出 `Heart complete.`。
