@@ -1,0 +1,17 @@
+{
+  "delta_min": 6.0,
+  "contrast_ref": 13.168368072509766,
+  "ratio_ref": 0.09329791666666666,
+  "coherence_ref": 0.9,
+  "row_ref": 0.9,
+  "ratio_max": 0.6,
+  "jump_allow": 8.189999999999998,
+  "jump_scale": 40.0,
+  "absent_row": 0.15,
+  "absent_coherence": 0.15,
+  "tau_down": 0.15,
+  "tau_up": 0.35,
+  "q_stop": 0.25,
+  "q_resume": 0.55,
+  "q_full": 0.85
+}

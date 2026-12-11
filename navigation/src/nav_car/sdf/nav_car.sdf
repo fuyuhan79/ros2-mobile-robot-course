@@ -1,0 +1,599 @@
+<?xml version="1.0" ?>
+<sdf version='1.9'>
+  <model name="nav_car">  
+  <pose>0.0 0.0 0.0 0.0 0.0 0.0</pose>
+
+    <link name="base_footprint"/>
+
+    <link name="base_link">
+
+      <inertial>
+        <mass>13.1175</mass>
+        <inertia>
+          <ixx>0.0777485156</ixx><ixy>0</ixy><ixz>0</ixz>
+          <iyy>0.120025125</iyy><iyz>0</iyz>
+          <izz>0.195806016</izz>
+        </inertia>
+      </inertial>
+
+      <collision name="base_collision">
+        <geometry>
+          <box>
+            <size>0.33 0.265 0.03</size>
+          </box>
+        </geometry>
+      </collision>
+
+      <visual name="base_visual">
+        <geometry>
+          <box>
+            <size>0.33 0.265 0.03</size>
+          </box>
+        </geometry>
+        <material>
+          <ambient>0.5 0.5 1.0 1</ambient>
+          <diffuse>0.5 0.5 1.0 1</diffuse>
+          <specular>0.5 0.5 1.0 1</specular>
+        </material>
+      </visual>
+    </link>
+
+    <link name="imu_link">
+      <pose>0.1 0 0.015 0 0 0</pose>
+      <inertial>
+        <mass>0.001</mass>
+        <inertia>
+          <ixx>1.66666667e-08</ixx><ixy>0</ixy><ixz>0</ixz>
+          <iyy>1.66666667e-08</iyy><iyz>0</iyz>
+          <izz>1.66666667e-08</izz>
+        </inertia>
+      </inertial>
+      <collision name="imu_collision">
+        <geometry>
+          <box>
+            <size>0.01 0.01 0.01</size>
+          </box>
+        </geometry>
+      </collision>
+
+      <visual name="imu_visual">
+        <geometry>
+          <box>
+            <size>0.01 0.01 0.01</size>
+          </box>
+        </geometry>
+        <material>
+          <ambient>1 1 0.0 1</ambient>
+          <diffuse>1 1 0.0 1</diffuse>
+          <specular>1 1 0.0 1</specular>
+        </material>
+      </visual>
+      <sensor name='carimu' type='imu'>
+          <topic>/imu</topic>
+          <update_rate>200</update_rate>
+          <enable_metrics>false</enable_metrics>
+          <imu>
+            <orientation_reference_frame>
+              <localization>CUSTOM</localization>
+              <custom_rpy>0 0 0</custom_rpy>
+              <grav_dir_x>1 0 0</grav_dir_x>
+            </orientation_reference_frame>
+            <angular_velocity>
+              <x>
+                <noise type='gaussian'>
+                  <mean>0</mean>
+                  <stddev>0.00020000000000000001</stddev>
+                  <bias_mean>0</bias_mean>
+                  <bias_stddev>0</bias_stddev>
+                  <dynamic_bias_stddev>0</dynamic_bias_stddev>
+                  <dynamic_bias_correlation_time>0</dynamic_bias_correlation_time>
+                  <precision>0</precision>
+                </noise>
+              </x>
+              <y>
+                <noise type='gaussian'>
+                  <mean>0</mean>
+                  <stddev>0.00020000000000000001</stddev>
+                  <bias_mean>0</bias_mean>
+                  <bias_stddev>0</bias_stddev>
+                  <dynamic_bias_stddev>0</dynamic_bias_stddev>
+                  <dynamic_bias_correlation_time>0</dynamic_bias_correlation_time>
+                  <precision>0</precision>
+                </noise>
+              </y>
+              <z>
+                <noise type='gaussian'>
+                  <mean>0</mean>
+                  <stddev>0.00020000000000000001</stddev>
+                  <bias_mean>0</bias_mean>
+                  <bias_stddev>0</bias_stddev>
+                  <dynamic_bias_stddev>0</dynamic_bias_stddev>
+                  <dynamic_bias_correlation_time>0</dynamic_bias_correlation_time>
+                  <precision>0</precision>
+                </noise>
+              </z>
+            </angular_velocity>
+            <linear_acceleration>
+              <x>
+                <noise type='gaussian'>
+                  <mean>0</mean>
+                  <stddev>0.017000000000000001</stddev>
+                  <bias_mean>0</bias_mean>
+                  <bias_stddev>0</bias_stddev>
+                  <dynamic_bias_stddev>0</dynamic_bias_stddev>
+                  <dynamic_bias_correlation_time>0</dynamic_bias_correlation_time>
+                  <precision>0</precision>
+                </noise>
+              </x>
+              <y>
+                <noise type='gaussian'>
+                  <mean>0</mean>
+                  <stddev>0.017000000000000001</stddev>
+                  <bias_mean>0</bias_mean>
+                  <bias_stddev>0</bias_stddev>
+                  <dynamic_bias_stddev>0</dynamic_bias_stddev>
+                  <dynamic_bias_correlation_time>0</dynamic_bias_correlation_time>
+                  <precision>0</precision>
+                </noise>
+              </y>
+              <z>
+                <noise type='gaussian'>
+                  <mean>0</mean>
+                  <stddev>0.017000000000000001</stddev>
+                  <bias_mean>0</bias_mean>
+                  <bias_stddev>0</bias_stddev>
+                  <dynamic_bias_stddev>0</dynamic_bias_stddev>
+                  <dynamic_bias_correlation_time>0</dynamic_bias_correlation_time>
+                  <precision>0</precision>
+                </noise>
+              </z>
+            </linear_acceleration>
+            <enable_orientation>true</enable_orientation>
+          </imu>
+        </sensor>
+    </link>
+
+    <link name="base_scan">    
+      <pose>0 0 0.04 0 0 0</pose>
+      <inertial>
+        <mass>0.235619449</mass>
+        <inertia>
+          <ixx>0.000164933614</ixx><ixy>0</ixy><ixz>0</ixz>
+          <iyy>0.000164933614</iyy><iyz>0</iyz>
+          <izz>0.000294524311</izz>
+        </inertia>
+      </inertial>
+
+      <collision name="lidar_sensor_collision">
+        <geometry>
+          <cylinder>
+            <radius>0.05</radius>
+            <length>0.03</length>
+          </cylinder>
+        </geometry>
+      </collision>
+
+      <visual name="lidar_sensor_visual">
+        <geometry>
+          <cylinder>
+            <radius>0.05</radius>
+            <length>0.03</length>
+          </cylinder>
+        </geometry>
+        <material>
+          <ambient>0 1 0.0 1</ambient>
+          <diffuse>0 1 0.0 1</diffuse>
+          <specular>0 1 0.0 1</specular>
+        </material>
+      </visual>
+      
+      <sensor name='hls_lfcd_lds' type='gpu_lidar'>
+        <pose>-0.064 0 0.121 0 0 0</pose>
+        <topic>lidar</topic>
+        <update_rate>5</update_rate>
+        <ignition_frame_id>base_scan</ignition_frame_id>
+        <ray>
+          <scan>
+            <horizontal>
+              <samples>360</samples>
+              <resolution>1.000000</resolution>
+              <min_angle>0.000000</min_angle>
+              <max_angle>6.280000</max_angle>
+            </horizontal>
+          </scan>
+          <range>
+            <min>0.120000</min>
+            <max>10</max>
+            <resolution>0.015000</resolution>
+          </range>
+          <noise>
+            <type>gaussian</type>
+            <mean>0.0</mean>
+            <stddev>0.001</stddev>
+          </noise>
+        </ray>
+        <always_on>1</always_on>
+        <visualize>true</visualize>
+      </sensor>
+    </link>
+
+    <link name="wheel_left_link">
+      <pose degrees="true">0.13 0.145 0 -90 0 0</pose>
+      <inertial>
+        <mass>0.07696902</mass>
+        <inertia>
+          <ixx>2.61373964e-05</ixx><ixy>0</ixy><ixz>0</ixz>
+          <iyy>2.61373964e-05</iyy><iyz>0</iyz>
+          <izz>4.71435248e-05</izz>
+        </inertia>
+      </inertial>
+
+      <collision name="wheel_left_collision">
+        <geometry>
+          <cylinder>
+            <radius>0.035</radius>
+            <length>0.02</length>
+          </cylinder>
+        </geometry>
+        <surface>
+          <friction>
+            <ode>
+              <mu>1.0</mu>
+              <mu2>1.0</mu2>
+              <fdir1>0 0 0</fdir1>
+              <slip1>0.0</slip1>
+              <slip2>0.0</slip2>
+            </ode>
+          </friction>
+          <contact>
+            <ode>
+              <soft_cfm>0</soft_cfm>
+              <soft_erp>0.2</soft_erp>
+              <kp>1e+5</kp>
+              <kd>1</kd>
+              <max_vel>0.01</max_vel>
+              <min_depth>0.001</min_depth>
+            </ode>
+          </contact>
+        </surface>
+      </collision>
+
+      <visual name="wheel_left_visual">
+        <geometry>
+          <cylinder>
+            <radius>0.035</radius>
+            <length>0.02</length>
+          </cylinder>
+        </geometry>
+        <material>
+          <ambient>1 0 1.0 1</ambient>
+          <diffuse>1 0 1.0 1</diffuse>
+          <specular>1 0 1.0 1</specular>
+        </material>
+      </visual>
+    </link>
+
+    <link name="wheel_left_link2">
+      <pose degrees="true">-0.13 0.145 0 -90 0 0</pose>
+      <inertial>
+        <mass>0.07696902</mass>
+        <inertia>
+          <ixx>2.61373964e-05</ixx><ixy>0</ixy><ixz>0</ixz>
+          <iyy>2.61373964e-05</iyy><iyz>0</iyz>
+          <izz>4.71435248e-05</izz>
+        </inertia>
+      </inertial>
+
+      <collision name="wheel_left_collision">
+        <geometry>
+          <cylinder>
+            <radius>0.035</radius>
+            <length>0.02</length>
+          </cylinder>
+        </geometry>
+        <surface>
+          <friction>
+            <ode>
+              <mu>1.0</mu>
+              <mu2>1.0</mu2>
+              <fdir1>0 0 0</fdir1>
+              <slip1>0.0</slip1>
+              <slip2>0.0</slip2>
+            </ode>
+          </friction>
+          <contact>
+            <ode>
+              <soft_cfm>0</soft_cfm>
+              <soft_erp>0.2</soft_erp>
+              <kp>1e+5</kp>
+              <kd>1</kd>
+              <max_vel>0.01</max_vel>
+              <min_depth>0.001</min_depth>
+            </ode>
+          </contact>
+        </surface>
+      </collision>
+
+      <visual name="wheel_left_visual">
+        <geometry>
+          <cylinder>
+            <radius>0.035</radius>
+            <length>0.02</length>
+          </cylinder>
+        </geometry>
+        <material>
+          <ambient>1 0 1.0 1</ambient>
+          <diffuse>1 0 1.0 1</diffuse>
+          <specular>1 0 1.0 1</specular>
+        </material>
+      </visual>
+    </link>
+
+    <link name="wheel_right_link">
+      <pose degrees="true">0.13 -0.145 0 -90 0 0</pose>
+      <inertial>
+        <mass>0.07696902</mass>
+        <inertia>
+          <ixx>2.61373964e-05</ixx><ixy>0</ixy><ixz>0</ixz>
+          <iyy>2.61373964e-05</iyy><iyz>0</iyz>
+          <izz>4.71435248e-05</izz>
+        </inertia>
+      </inertial>
+    
+      <collision name="wheel_right_collision">
+       
+        <geometry>
+          <cylinder>
+            <radius>0.035</radius>
+            <length>0.02</length>
+          </cylinder>
+        </geometry>
+        <surface>
+          <!-- This friction pamareter don't contain reliable data!! -->
+          <friction>
+            <ode>
+              <mu>1.0</mu>
+              <mu2>1.0</mu2>
+              <fdir1>0 0 0</fdir1>
+              <slip1>0.0</slip1>
+              <slip2>0.0</slip2>
+            </ode>
+          </friction>
+          <contact>
+            <ode>
+              <soft_cfm>0</soft_cfm>
+              <soft_erp>0.2</soft_erp>
+              <kp>1e+5</kp>
+              <kd>1</kd>
+              <max_vel>0.01</max_vel>
+              <min_depth>0.001</min_depth>
+            </ode>
+          </contact>
+        </surface>
+      </collision>
+
+      <visual name="wheel_right_visual">
+        <geometry>
+          <cylinder>
+            <radius>0.035</radius>
+            <length>0.02</length>
+          </cylinder>
+        </geometry>
+        <material>
+          <ambient>1 1 0 1</ambient>
+          <diffuse>1 1 0 1</diffuse>
+          <specular>1 1 0 1</specular>
+        </material>
+      </visual>
+    </link>
+
+    <link name="wheel_right_link2">
+      <pose degrees="true">-0.13 -0.145 0 -90 0 0</pose>
+      <inertial>
+        <mass>0.07696902</mass>
+        <inertia>
+          <ixx>2.61373964e-05</ixx><ixy>0</ixy><ixz>0</ixz>
+          <iyy>2.61373964e-05</iyy><iyz>0</iyz>
+          <izz>4.71435248e-05</izz>
+        </inertia>
+      </inertial>
+    
+      <collision name="wheel_right_collision">
+       
+        <geometry>
+          <cylinder>
+            <radius>0.035</radius>
+            <length>0.02</length>
+          </cylinder>
+        </geometry>
+        <surface>
+          <!-- This friction pamareter don't contain reliable data!! -->
+          <friction>
+            <ode>
+              <mu>1.0</mu>
+              <mu2>1.0</mu2>
+              <fdir1>0 0 0</fdir1>
+              <slip1>0.0</slip1>
+              <slip2>0.0</slip2>
+            </ode>
+          </friction>
+          <contact>
+            <ode>
+              <soft_cfm>0</soft_cfm>
+              <soft_erp>0.2</soft_erp>
+              <kp>1e+5</kp>
+              <kd>1</kd>
+              <max_vel>0.01</max_vel>
+              <min_depth>0.001</min_depth>
+            </ode>
+          </contact>
+        </surface>
+      </collision>
+
+      <visual name="wheel_right_visual">
+        <geometry>
+          <cylinder>
+            <radius>0.035</radius>
+            <length>0.02</length>
+          </cylinder>
+        </geometry>
+        <material>
+          <ambient>1 1 0 1</ambient>
+          <diffuse>1 1 0 1</diffuse>
+          <specular>1 1 0 1</specular>
+        </material>
+      </visual>
+    </link>
+
+    <link name="camera_link">
+      <pose>0.13 0 0.03 0 0 0</pose>
+      <sensor name="camera" type="camera">
+        <camera>
+          <horizontal_fov>1.085595</horizontal_fov>
+          <image>
+            <width>640</width>
+            <height>480</height>
+          </image>
+          <clip>
+            <near>0.03</near>
+            <far>100</far>
+          </clip>
+        </camera>
+        <always_on>1</always_on>
+        <update_rate>30</update_rate>
+        <visualize>true</visualize>
+        <topic>camera</topic>
+      </sensor>
+      <inertial>
+        <mass>0.001</mass>
+        <inertia>
+          <ixx>1.66666667e-08</ixx><ixy>0</ixy><ixz>0</ixz>
+          <iyy>1.66666667e-08</iyy><iyz>0</iyz>
+          <izz>1.66666667e-08</izz>
+        </inertia>
+      </inertial>
+      <collision name="camera_collision">
+        <geometry>
+          <box>
+            <size>0.01 0.01 0.01</size>
+          </box>
+        </geometry>
+      </collision>
+
+      <visual name="camera_visual">
+        <geometry>
+          <box>
+            <size>0.01 0.01 0.01</size>
+          </box>
+        </geometry>
+        <material>
+          <ambient>0 1 0.0 1</ambient>
+          <diffuse>0 1 0.0 1</diffuse>
+          <specular>0 1 0.0 1</specular>
+        </material>
+      </visual>
+    </link>    
+
+    <joint name="base_joint" type="fixed">
+      <parent>base_footprint</parent>
+      <child>base_link</child>
+      <pose>0.0 0.0 0.010 0 0 0</pose>
+    </joint>
+
+    <joint name="wheel_left_joint" type="revolute">
+      <parent>base_link</parent>
+      <child>wheel_left_link</child>
+      <axis>
+        <xyz>0 0 1</xyz>
+      </axis>
+    </joint>
+
+    <joint name="wheel_left_joint2" type="revolute">
+      <parent>base_link</parent>
+      <child>wheel_left_link2</child>
+      <axis>
+        <xyz>0 0 1</xyz>
+      </axis>
+    </joint>
+
+    <joint name="wheel_right_joint" type="revolute">
+      <parent>base_link</parent>
+      <child>wheel_right_link</child>
+      <axis>
+        <xyz>0 0 1</xyz>
+      </axis>
+    </joint>
+
+    <joint name="wheel_right_joint2" type="revolute">
+      <parent>base_link</parent>
+      <child>wheel_right_link2</child>
+      <axis>
+        <xyz>0 0 1</xyz>
+      </axis>
+    </joint>
+
+    <joint name="imu_joint" type="fixed">
+      <parent>base_link</parent>
+      <child>imu_link</child>
+      <pose>0 0 0 0 0 0</pose>
+      <axis>
+        <xyz>0 0 1</xyz>
+      </axis>
+    </joint>    
+
+    <joint name="lidar_joint" type="fixed">
+      <parent>base_link</parent>
+      <child>base_scan</child>
+      <pose>-0.064 0 0.121 0 0 0</pose>
+      <axis>
+        <xyz>0 0 1</xyz>
+      </axis>
+    </joint>
+
+    <joint name="camera_joint" type="fixed">
+      <parent>base_link</parent>
+      <child>camera_link</child>
+      <pose>0 0 0 0 0 0</pose>
+      <axis>
+        <xyz>0 0 1</xyz>
+      </axis>
+    </joint>
+
+    
+    <plugin name='ignition::gazebo::systems::DiffDrive' filename='ignition-gazebo-diff-drive-system'>
+        <left_joint>wheel_left_joint</left_joint>
+        <left_joint>wheel_left_joint2</left_joint>
+        <right_joint>wheel_right_joint</right_joint>
+        <right_joint>wheel_right_joint2</right_joint>
+        <!-- Effective skid-steer track width calibrated against simulated body yaw. -->
+        <wheel_separation>0.395</wheel_separation>
+        <wheel_radius>0.035</wheel_radius>
+        <max_linear_acceleration>1</max_linear_acceleration>
+        <min_linear_acceleration>-1</min_linear_acceleration>
+        <!-- Angular acceleration stays bounded; finite angular jerk caused stop oscillation. -->
+        <max_angular_acceleration>2</max_angular_acceleration>
+        <min_angular_acceleration>-2</min_angular_acceleration>
+        <max_linear_jerk>10</max_linear_jerk>
+        <min_linear_jerk>-10</min_linear_jerk>
+        <max_linear_velocity>0.46</max_linear_velocity>
+        <min_linear_velocity>-0.46</min_linear_velocity>
+        <max_angular_velocity>1.9</max_angular_velocity>
+        <min_angular_velocity>-1.9</min_angular_velocity>
+        <topic>/cmd_vel</topic>
+        <odom_topic>/odom</odom_topic>
+        <tf_topic>/tf</tf_topic>
+        <frame_id>odom</frame_id>
+        <child_frame_id>base_footprint</child_frame_id>
+        <odom_publish_frequency>30</odom_publish_frequency>
+      </plugin>
+      <plugin name='ignition::gazebo::systems::JointStatePublisher' filename='ignition-gazebo-joint-state-publisher-system'>
+        <joint_name>wheel_left_joint</joint_name>
+        <joint_name>wheel_left_joint2</joint_name>
+        <joint_name>wheel_right_joint</joint_name>
+        <joint_name>wheel_right_joint2</joint_name>
+        <topic>/joint_states</topic>
+        <update_rate>30</update_rate>
+      </plugin>
+  
+  </model>
+</sdf>

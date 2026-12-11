@@ -1,0 +1,10 @@
+{
+  "stage": "workspace_preparation",
+  "runtime_features_implemented": [],
+  "map_provenance": "nav_car bundled maps are teacher references only",
+  "next_stage": [
+    "single cmd_vel arbiter",
+    "scan/odom/tf/clock preflight"
+  ],
+  "mapping_or_navigation_results": false
+}
