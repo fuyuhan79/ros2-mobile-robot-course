@@ -1,12 +1,12 @@
 # ROS 2 移动机器人课程项目
 
-我在 Ubuntu 22.04、ROS 2 Humble 和 Gazebo Fortress 中做了两组实验。一组在蓝线赛道上测试遮挡和停帧后的停车与恢复。另一组手动采集激光建立地图，再用这张地图定位和导航。双海龟画心形的脚本放在 `turtlesim`。
+我在 Ubuntu 22.04、ROS 2 Humble 和 Gazebo Fortress 中做了两组实验。一组在蓝线赛道上测试遮挡和停帧后的停车与恢复。另一组手动采集激光建立地图，再用这张地图定位和导航。双海龟绘制心形的脚本和实验报告放在 `turtlesim`。
 
 | 目录 | 内容 |
 | --- | --- |
 | [navigation](navigation) | ROS 2 功能包、本人地图、AMCL/Nav2 配置、目标及实测记录 |
 | [vision](vision) | 循迹控制功能包、停帧与遮挡曲线、六次故障恢复整圈结果 |
-| [turtlesim](turtlesim) | 双海龟心形绘制脚本 |
+| [turtlesim](turtlesim) | 双海龟协同绘制心形的脚本与实验报告 |
 
 ## 综合实验报告
 
@@ -88,6 +88,10 @@ python3 tools/run_goal.py "$batch" 0 --attempt smoke
 
 [`trackroad`](vision/src/trackroad) 基于课程 `ros2_ws7` 源码，增加接收超时保护、蓝线证据评分、速度协调和恢复斜坡。功能包在原循迹仿真工作区运行，所需场景、相机桥接与故障转发由原实验环境提供。六次故障恢复整圈的条件、指标与结果见[实测记录](vision/results/故障后整圈结果说明.md)。
 
-## 双海龟绘制
+## 双海龟协同绘制心形
+
+[实验报告 PDF（11 页）](turtlesim/heart-report.pdf) · [可编辑 Word](turtlesim/heart-report.docx) · [绘图源码](turtlesim/draw_heart.py)
+
+报告第 3–4 页介绍心形航点采样、坐标变换与速度控制，第 8 页对比初版超时和修订后闭合的绘图结果，第 9–11 页展示 ROS 2 接口验证与绘图节点的通信结构。
 
 加载 Humble 环境后，在一个终端运行 `ros2 run turtlesim turtlesim_node`，另一个终端执行 `python3 turtlesim/draw_heart.py`。脚本分别读取左右海龟位姿并发布速度，两侧均达到末点阈值后输出 `Heart complete.`。
