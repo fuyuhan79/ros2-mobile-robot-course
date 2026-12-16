@@ -70,7 +70,7 @@ ros2 launch course_navigation nav2_velocity_route.launch.py \
   params_file:="$PWD/config/navigation_rotate_to_heading.yaml" autostart:=true
 ```
 
-各启动文件的作用见 [course_navigation 说明](navigation/src/course_navigation/README.md)。参数和重试过程见[导航记录](navigation/results/parameter_notes.md)。历史复跑说明中的绝对路径对应原虚拟机。
+各启动文件的作用见 [course_navigation 说明](navigation/src/course_navigation/README.md)。参数和重试过程见[导航记录](navigation/results/parameter_notes.md)。从已有地图重新启动的步骤见[导航复跑说明](navigation/results/continuation.md)。
 
 验证导航时，先退出键盘控制，确认 AMCL 已完成初始定位、速度仲裁处于 `manual`，再在加载环境的终端从 `navigation` 目录运行以下命令：
 
@@ -82,11 +82,11 @@ python3 tools/run_goal.py "$batch" 0 --attempt smoke
 
 目标编号 `0` 检查 Nav2 接口，预检结果写入 `$batch/preflight_smoke.json`。预检通过后，将 `0` 改为 `1` 可测试西南通道目标，结果写入 `$batch/smoke_goal1/result.json`。此命令使用上方的导航配置进行单目标核验。原实验的控制器切换及东北段重试起点见[导航记录](navigation/results/parameter_notes.md)。
 
-三个目标各有一次达标实测。西南段使用 DWB，东北段初次定位失稳后取消停车，调整控制器与 AMCL 参数后完成东北和西北段。目标、各次尝试及终点误差见[结果表](navigation/results/results.csv)，最后一段见 [RViz 截图](navigation/results/rviz.png)。
+11 月 23 日的记录中，三个目标各有一次达标实测。西南段使用 DWB，东北段初次定位失稳后取消停车，调整控制器与 AMCL 参数后完成东北和西北段。目标、各次尝试及终点误差见[结果表](navigation/results/results.csv)，最后一段见 [RViz 截图](navigation/results/rviz.png)。
 
 ## 视觉循迹与故障恢复
 
-[`trackroad`](vision/src/trackroad) 基于课程 `ros2_ws7` 源码，增加接收超时保护、蓝线证据评分、速度协调和恢复斜坡。功能包在原循迹仿真工作区运行，所需场景、相机桥接与故障转发由原实验环境提供。六次故障恢复整圈的条件、指标与结果见[实测记录](vision/results/故障后整圈结果说明.md)。
+[`trackroad`](vision/src/trackroad) 基于课程 `ros2_ws7` 源码，增加接收超时保护、蓝线证据评分、速度协调和恢复斜坡。功能包在原循迹仿真工作区运行，所需场景、相机桥接与故障转发由原实验环境提供。11 月 21 日，我分别做了三次灰度遮挡和三次停帧试验。两组平均停车延迟分别为 0.279 s 和 0.796 s。12 月的录屏展示原版循迹过程，停车和恢复时间取自 11 月的日志。整圈判据与逐轮数据见[实测记录](vision/results/故障后整圈结果说明.md)。
 
 ## 双海龟协同绘制心形
 
@@ -94,4 +94,12 @@ python3 tools/run_goal.py "$batch" 0 --attempt smoke
 
 报告第 3–4 页介绍心形航点采样、坐标变换与速度控制，第 8 页对比初版超时和修订后闭合的绘图结果，第 9–11 页展示 ROS 2 接口验证与绘图节点的通信结构。
 
-加载 Humble 环境后，在一个终端运行 `ros2 run turtlesim turtlesim_node`，另一个终端执行 `python3 turtlesim/draw_heart.py`。脚本分别读取左右海龟位姿并发布速度，两侧均达到末点阈值后输出 `Heart complete.`。
+我把心形分成左右两半，每侧取 81 个航点。两只海龟分别根据自己的位姿计算速度。中间航点允许在距离 0.055 以内切换，末点收紧到 0.018，减少心尖处的缺口。
+
+两个终端都先执行 `source /opt/ros/humble/setup.bash`。第一个终端运行 `ros2 run turtlesim turtlesim_node`。退出键盘控制后，在第二个终端从仓库根目录执行以下命令。报告第 6 页的 `~/draw_heart.py` 适用于已把脚本复制到主目录的情况。
+
+```bash
+python3 turtlesim/draw_heart.py
+```
+
+脚本会重置画布、移除默认海龟，再生成 `turtle_left` 和 `turtle_right`。两侧都到达末点后才输出 `Heart complete.`。绘图循环的时限是 60 s。

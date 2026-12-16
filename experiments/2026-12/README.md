@@ -4,6 +4,8 @@
 
 [六页复验简报](report.pdf) · [导航六次执行记录](navigation.csv) · [视觉故障六轮数据](vision-2026-11-21.csv)
 
+综合报告表 2 对应 [11 月 21 日循迹数据](vision-2026-11-21.csv)，表 3 对应 [11 月 23 日导航结果](../../navigation/results/results.csv)中 `passed=True` 的三行，表 4 列出 [12 月导航复验](navigation.csv)的全部六次执行。
+
 ## 2026 年 12 月 15 日 · 自主导航
 
 在独立工作区按西南、东北、西北的顺序发送目标，超时后从当前停车位置继续。三个目标最终均达标，首次执行通过 1 个。复验保留全部六次执行，和 [11 月调试记录](../../navigation/results/results.csv) 分开统计。
@@ -14,7 +16,7 @@
 | 东北房间 | 超时 | 1 | 0.095 m | 8.78° | 10.872 m |
 | 西北房间 | 超时 | 2 | 0.087 m | 8.93° | 0.439 m |
 
-西北目标的前两次执行都触发了 [240 s 墙钟超时](../../navigation/config/goals.json)。异常分支还会尝试取消、切回手动并检查停车，记录总时长因此超过 240 s。第一次重试在取消过程中访问了已关闭的文件，未获得取消确认。三次 TF 路程合计 23.028 m，最后一次仅覆盖终点附近的调整。
+西北目标的前两次执行都触发了 [240 s 墙钟超时](../../navigation/config/goals.json)。异常分支还会尝试取消、切回手动并检查停车，记录总时长因此超过 240 s。第一次重试在取消过程中访问了已关闭的文件，未获得取消确认。三次 TF 路程分别为 11.603806、10.985384 和 0.438537 m，合计约 23.028 m。表中的 0.439 m 只对应最后一次终点调整。
 
 导航数据由终端截图中的 result.json 字段转录，数值保留至多六位小数。空白表示截图未显示有效数值，不能按零处理。goal 为记录目录名，status 为动作状态，pass 为[验收脚本](../../navigation/tools/run_goal.py)的结果。wall_s 和 sim_s 分别为实际耗时与仿真耗时，continuous_wall_s 为连续满足停车条件的实际时长。成功时在动作完成后记录耗时，超时时在收尾后记录。
 
@@ -29,7 +31,7 @@
 | 灰度遮挡 | 0.279 s | 2.114 s |
 | 停帧 | 0.796 s | 1.896 s |
 
-视觉 CSV 从该批次的 extended_summary.json 提取。command_stop_delay_s、actual_stop_delay_s 以故障开始计时，分别记录首次零指令和实际停车。last_valid_to_zero_s 从最后一次有效接收计时，仅用于停帧。resume_speed80_delay_s 从故障解除计时。上述延迟均为墙钟秒，整圈仿真时长另列于 lap_sim_s。
+视觉 CSV 从原实验的 `extended_summary.json` 提取。按故障类型分组，各取三轮的算术平均值。两组平均停车延迟相差 0.517 s。command_stop_delay_s、actual_stop_delay_s 以故障开始计时，分别记录首次零指令和实际停车。last_valid_to_zero_s 从最后一次有效接收计时，仅用于停帧。resume_speed80_delay_s 从故障解除计时。上述延迟均为墙钟秒，整圈仿真时长另列于 lap_sim_s。
 
 ![上排为灰度遮挡，下排为停帧，每列对应一次整圈试验](../../vision/results/all_six_trajectories.png)
 
