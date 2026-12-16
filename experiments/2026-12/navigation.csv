@@ -1,0 +1,7 @@
+goal,status,pass,wall_s,sim_s,xy_error_m,yaw_error_deg,path_m,continuous_wall_s,error
+smoke_goal1,4,true,,,0.125026,8.060166,4.978754,1.001455,
+smoke_goal2,,false,,,7.090691,38.027789,3.474741,,Goal wall timeout
+retry1_goal2,4,true,96.073731,50.601000,0.094511,8.784123,10.871832,,
+smoke_goal3,,false,244.936122,95.094000,3.684726,126.967032,11.603806,,Goal wall timeout
+retry1_goal3,,false,245.371726,89.061000,0.375572,54.281648,10.985384,1.001505,Goal wall timeout (cancel_error: I/O operation on closed file)
+retry2_goal3,4,true,77.489985,27.144000,0.086732,8.928122,0.438537,1.012197,
