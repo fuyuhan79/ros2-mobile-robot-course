@@ -35,7 +35,7 @@ ros2 launch course_navigation nav2_velocity_route.launch.py \
 
 ## 预检和单目标验收
 
-退出键盘控制，确认没有其他控制器向底盘发指令。在终端 4 检查仲裁器的 `source` 为 `manual`，再创建独立结果目录。编号 0 只做预检。
+退出键盘控制，确认没有其他控制器向底盘发指令。在终端 4 检查仲裁器的 `source` 为 `manual`，再创建独立结果目录。编号 0 检查节点状态、速度通路、代价地图和三段规划，不发送行驶目标。
 
 ```bash
 ros2 param get /velocity_arbiter source
@@ -53,6 +53,8 @@ python3 tools/run_goal.py "$batch" 1 --attempt smoke
 cat "$batch/smoke_goal1/result.json"
 ```
 
-[目标配置](../config/goals.json)中的 1、2、3 分别对应西南通道、东北房间、西北房间，墙钟超时分别为 120、180、240 s。每段先检查动作成功、位置误差不超过 0.20 m、偏航误差不超过 15°，并确认速度指令和里程计连续满足停车条件至少 1 s，再进行下一段。
+[目标配置](../config/goals.json)中的 1、2、3 分别对应西南通道、东北房间、西北房间，墙钟超时分别为 120、180、240 s。
+
+[验收脚本](../tools/run_goal.py)要求动作成功，位置误差不超过 0.20 m，偏航误差不超过 15°。停车时同时检查 `/cmd_vel` 和 `/odom`。两路消息的前向速度绝对值都要低于 0.01 m/s，偏航角速度绝对值都要低于 0.02 rad/s，连续保持至少 1 s。确认 `pass` 为 `true` 后再进行下一段。
 
 超时后检查取消结果、仲裁来源和停车记录。确认旧目标已结束、车辆停稳后，保留原目录，从实际停车位置重试。同一目标每次换用新的 `--attempt` 名称，例如 `retry1`、`retry2`。重复使用已有目录会触发 `FileExistsError`。每次的 `path_m` 只统计该次执行，例子见[12 月西北目标记录](../../experiments/2026-12/README.md)。

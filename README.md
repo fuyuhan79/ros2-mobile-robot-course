@@ -4,7 +4,7 @@
 
 | 目录 | 内容 |
 | --- | --- |
-| [navigation](navigation) | ROS 2 功能包、本人地图、AMCL/Nav2 配置、目标及实测记录 |
+| [navigation](navigation) | ROS 2 功能包、自建地图、AMCL/Nav2 配置、目标及实测记录 |
 | [vision](vision) | 循迹控制功能包、停帧与遮挡曲线、六次故障恢复整圈结果 |
 | [turtlesim](turtlesim) | 双海龟协同绘制心形的脚本与实验报告 |
 
@@ -54,7 +54,7 @@ ros2 run teleop_twist_keyboard teleop_twist_keyboard --ros-args \
 
 原地图北墙有缺口，我检查了已保存的扫描与栅格索引，用原扫描和位姿图重栅格化后恢复墙线。图中是修正前后的对照，完整地图见[最终建图截图](navigation/results/slam_final_rviz.png)。
 
-定位时先结束建图，再运行 `sim_preflight.launch.py`。另开终端，加载同一个工作区与仿真环境，从 `navigation` 目录启动定位：
+定位前先关闭建图进程，在已加载工作区环境的终端运行 `ros2 launch course_navigation sim_preflight.launch.py`。另开终端，加载同一个工作区与仿真环境，从 `navigation` 目录启动定位：
 
 ```bash
 ros2 launch nav2_bringup localization_launch.py \
@@ -63,7 +63,7 @@ ros2 launch nav2_bringup localization_launch.py \
   use_sim_time:=true use_composition:=False autostart:=true
 ```
 
-本人地图使用 [`final_map_loader/map.yaml`](navigation/config/final_map_loader/map.yaml) 加载，`free_thresh` 取 `0.196`，使 PGM 中的未知格保留原义。按实际出生点初始化 AMCL，确认地图与激光对齐后，再运行：
+实验地图使用 [`final_map_loader/map.yaml`](navigation/config/final_map_loader/map.yaml) 加载，`free_thresh` 取 `0.196`，使 PGM 中的未知格保留原义。按实际出生点初始化 AMCL，确认地图与激光对齐后，再运行：
 
 ```bash
 ros2 launch course_navigation nav2_velocity_route.launch.py \
@@ -86,7 +86,9 @@ python3 tools/run_goal.py "$batch" 0 --attempt smoke
 
 ## 视觉循迹与故障恢复
 
-[`trackroad`](vision/src/trackroad) 基于课程 `ros2_ws7` 源码，增加接收超时保护、蓝线证据评分、速度协调和恢复斜坡。功能包在原循迹仿真工作区运行，所需场景、相机桥接与故障转发由原实验环境提供。11 月 21 日，我分别做了三次灰度遮挡和三次停帧试验。两组平均停车延迟分别为 0.279 s 和 0.796 s。12 月的录屏展示原版循迹过程，停车和恢复时间取自 11 月的日志。整圈判据与逐轮数据见[实测记录](vision/results/故障后整圈结果说明.md)。
+[`trackroad`](vision/src/trackroad) 基于课程 `ros2_ws7` 源码，增加接收超时保护、蓝线证据评分、速度协调和恢复斜坡。仓库包含赛道模型和桥接配置。[默认启动文件](vision/src/trackroad/launch/trackroad.launch.py)启动原版循迹节点和相机桥接。[可信度保护节点](vision/src/trackroad/trackroad/confidence_guard.py)需单独运行，六轮试验还用到了原实验环境中的故障转发和采集脚本。
+
+11 月 21 日，我分别做了三次灰度遮挡和三次停帧试验。两组平均停车延迟分别为 0.279 s 和 0.796 s。12 月的录屏展示原版循迹过程，停车和恢复时间取自 11 月的日志。整圈判据与逐轮数据见[实测记录](vision/results/故障后整圈结果说明.md)。
 
 ## 双海龟协同绘制心形
 
@@ -102,4 +104,4 @@ python3 tools/run_goal.py "$batch" 0 --attempt smoke
 python3 turtlesim/draw_heart.py
 ```
 
-脚本会重置画布、移除默认海龟，再生成 `turtle_left` 和 `turtle_right`。两侧都到达末点后才输出 `Heart complete.`。绘图循环的时限是 60 s。
+脚本会重置画布、移除默认海龟，再生成 `turtle_left` 和 `turtle_right`。两侧都进入末点容差范围后才输出 `Heart complete.`。绘图循环的时限是 60 s。
