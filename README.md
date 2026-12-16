@@ -8,9 +8,15 @@
 | [vision](vision) | 循迹控制功能包、停帧与遮挡曲线、六次故障恢复整圈结果 |
 | [turtlesim](turtlesim) | 双海龟心形绘制脚本 |
 
+## 综合实验报告
+
+[最终版 PDF（20 页）](experiments/2026-12/final-report.pdf) · [可编辑 Word](experiments/2026-12/final-report.docx) · [实验截图、录屏与数据](experiments/2026-12/)
+
+第 4–7 页分析视觉循迹与故障恢复，第 8–15 页记录激光建图、定位和导航验收，第 17–20 页列出实验资料、速度通路及复现命令。
+
 ## 12 月复验
 
-[图文报告](experiments/2026-12/report.pdf) · [截图说明与两组 CSV](experiments/2026-12/)
+[六页复验简报](experiments/2026-12/report.pdf) · [截图说明与两组 CSV](experiments/2026-12/)
 
 12 月 15 日独立复验三个导航目标，西南首次达标，东北和西北分别重试一次和两次后达标。12 月 16 日补录赛道和车载相机画面。故障恢复曲线沿用 11 月六轮实测。
 

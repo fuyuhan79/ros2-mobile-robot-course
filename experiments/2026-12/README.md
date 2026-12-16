@@ -1,6 +1,8 @@
 # ROS 2 视觉循迹和自主导航复验
 
-[查看六页图文报告](report.pdf) · [导航六次执行记录](navigation.csv) · [视觉故障六轮数据](vision-2026-11-21.csv)
+[综合实验报告 PDF（20 页）](final-report.pdf) · [Word 版](final-report.docx)
+
+[六页复验简报](report.pdf) · [导航六次执行记录](navigation.csv) · [视觉故障六轮数据](vision-2026-11-21.csv)
 
 ## 2026 年 12 月 15 日 · 自主导航
 
@@ -16,11 +18,11 @@
 
 导航数据由终端截图中的 result.json 字段转录，数值保留至多六位小数。空白表示截图未显示有效数值，不能按零处理。goal 为记录目录名，status 为动作状态，pass 为[验收脚本](../../navigation/tools/run_goal.py)的结果。wall_s 和 sim_s 分别为实际耗时与仿真耗时，continuous_wall_s 为连续满足停车条件的实际时长。成功时在动作完成后记录耗时，超时时在收尾后记录。
 
-报告第 3、4 页展示建图、代价地图与规划路径，第 5、6 页展示执行结果和西北终点。复跑同一目标需要使用新的 `--attempt` 名称以保留旧记录。
+六页简报第 3、4 页展示建图、代价地图与规划路径，第 5、6 页展示执行结果和西北终点。复跑同一目标需要使用新的 `--attempt` 名称以保留旧记录。
 
 ## 2026 年 12 月 16 日 · 视觉循迹画面
 
-报告第 1 页展示原版控制器运行时的 Gazebo 外圈和 RViz 相机画面，取自同一轮的不同时间。第 2 页采用 **2026 年 11 月 21 日** 已完成的故障试验数据。灰度遮挡和停帧各三轮，六轮均完成整圈。
+六页简报第 1 页展示原版控制器运行时的 Gazebo 外圈和 RViz 相机画面，取自同一轮的不同时间。第 2 页采用 **2026 年 11 月 21 日** 已完成的故障试验数据。灰度遮挡和停帧各三轮，六轮均完成整圈。
 
 | 故障 | 平均停车延迟 | 解除故障后平均恢复到 0.8 m/s 的时间 |
 | --- | ---: | ---: |
@@ -32,3 +34,17 @@
 ![上排为灰度遮挡，下排为停帧，每列对应一次整圈试验](../../vision/results/all_six_trajectories.png)
 
 [整圈判据与数据说明](../../vision/results/故障后整圈结果说明.md) · [灰度遮挡响应](../../vision/results/degrade_speed_q_state.png) · [停帧响应](../../vision/results/drop3_speed_q_state.png)
+
+## 原始截图和录屏索引
+
+下表页码对应 20 页综合报告。文件名沿用采集编号，便于对照 [导航结果表](navigation.csv) 的记录目录名。截图中的终端输出有时包含上一轮结果，核对时以命令读取的目录为准。
+
+| 综合报告 | 实验记录 | 对应材料 |
+| --- | --- | --- |
+| 第 5 页 | 原版循迹与车载视野 | [赛道俯视图](evidence/38.png) · [车载图像](evidence/36.png) · [RViz 录屏 GIF](evidence/35.gif) |
+| 第 9 页 | 11 月地图边界核验 | [北墙修复前后对照](../../navigation/results/slam_north_wall_before_after.png) |
+| 第 14 页 | 西南首次达标 | [smoke_goal1](evidence/14.png) |
+| 第 14 页 | 东北两次执行 | [smoke_goal2](evidence/18.png) · [retry1_goal2](evidence/21.png) |
+| 第 14 页 | 西北前两次超时 | [smoke_goal3 和 retry1_goal3](evidence/28.png) · [取消错误与后续重试](evidence/31.png) |
+| 第 15 页 | 西北第二次重试达标 | [终点画面](evidence/30.png) · [retry2_goal3](evidence/32.png) |
+| 第 18–19 页 | 导航速度通路 | [节点全图](../../navigation/results/rqt_graph.png) · [话题重映射](../../navigation/src/course_navigation/launch/nav2_velocity_route.launch.py) |
