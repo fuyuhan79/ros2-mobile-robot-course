@@ -31,7 +31,7 @@
 | 灰度遮挡 | 0.279 s | 2.114 s |
 | 停帧 | 0.796 s | 1.896 s |
 
-视觉 CSV 取自原实验的 `extended_summary.json`。表中每个均值都由同一类故障的三轮数据算得。两组平均停车延迟相差 0.517 s。command_stop_delay_s、actual_stop_delay_s 以故障开始计时，分别记录首次零指令和实际停车。last_valid_to_zero_s 从最后一次有效接收计时，仅用于停帧。resume_speed80_delay_s 从故障解除计时。这些延迟按墙钟时间计算，整圈仿真时长单列在 `lap_sim_s` 中。
+视觉 CSV 取自原实验的 `extended_summary.json`。[复跑六轮整圈](../../vision/README.md)后，[分析入口](../../vision/tools/evaluate.py)会在新批次中生成同列名的 `analysis/vision.csv`。表中每个均值都由同一类故障的三轮数据算得。两组平均停车延迟相差 0.517 s。command_stop_delay_s、actual_stop_delay_s 以故障开始计时，分别记录首次零指令和实际停车。last_valid_to_zero_s 从最后一次有效接收计时，仅用于停帧。resume_speed80_delay_s 从故障解除计时。这些延迟按墙钟时间计算，整圈仿真时长单列在 `lap_sim_s` 中。
 
 ![上排为灰度遮挡，下排为停帧，每列对应一次整圈试验](../../vision/results/all_six_trajectories.png)
 

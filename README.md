@@ -86,7 +86,7 @@ python3 tools/run_goal.py "$batch" 0 --attempt smoke
 
 ## 视觉循迹与故障恢复
 
-[`trackroad`](vision/src/trackroad) 基于课程 `ros2_ws7` 源码，增加接收超时保护、蓝线证据评分、速度协调和恢复斜坡。仓库包含赛道模型和桥接配置。[默认启动文件](vision/src/trackroad/launch/trackroad.launch.py)启动原版循迹节点和相机桥接。[可信度保护节点](vision/src/trackroad/trackroad/confidence_guard.py)需单独运行，六轮试验还用到了原实验环境中的故障转发和采集脚本。
+[`trackroad`](vision/src/trackroad) 基于课程 `ros2_ws7` 源码，增加接收超时保护、蓝线证据评分、速度协调和恢复斜坡。仓库包含赛道模型和桥接配置。[默认启动文件](vision/src/trackroad/launch/trackroad.launch.py)启动原版循迹节点和相机桥接。复跑故障试验时，使用[批次脚本](vision/tools/run_trials.py)统一启动仿真、转发器和控制器。六轮整圈使用[可信度保护节点](vision/src/trackroad/trackroad/confidence_guard.py)，27 个短窗口分别测试三种控制模式。安装、运行和离线分析见[循迹实验复现说明](vision/README.md)。
 
 11 月 21 日，我分别做了三次灰度遮挡和三次停帧试验。两组平均停车延迟分别为 0.279 s 和 0.796 s。12 月的录屏展示原版循迹过程，停车和恢复时间取自 11 月的日志。整圈判据与逐轮数据见[实测记录](vision/results/故障后整圈结果说明.md)。
 
