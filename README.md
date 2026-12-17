@@ -11,11 +11,13 @@
 
 ## 港区巡检车自主导航与视觉核验
 
-[综合实验报告 PDF（21 页）](experiments/2026-12/final-report.pdf) · [可编辑 Word](experiments/2026-12/final-report.docx) · [65 秒演示](tidescout/videos/TideScout巡检演示.mp4) · [15 段实验录屏](tidescout/videos/) · [代码与实验数据](tidescout/)
+[综合实验报告 PDF（32 页）](experiments/2026-12/final-report.pdf) · [可编辑 Word](experiments/2026-12/final-report.docx) · [65 秒演示](tidescout/videos/TideScout巡检演示.mp4) · [15 段实验录屏](tidescout/videos/) · [代码与实验数据](tidescout/)
 
-第 8–19 页记录港区三站巡检。联合复测按 C → A → B 完成三站核验，最小激光净距为 20.74 cm，导航仿真时间为 299.495 s。第 20 页列出 17 次任务和录屏编号，第 21 页给出运行命令和源码索引。
+第 11–30 页记录港区三站巡检。联合复测按 C → A → B 完成三站核验，最小激光净距为 20.74 cm，导航仿真时间为 299.495 s。第 31 页列出 17 次任务和录屏编号，第 32 页给出运行命令和源码索引。
 
-第 2–7 页保留了[前期实验](experiments/2026-12/)的循迹故障恢复、激光建图、定位和三目标停车验收。
+第 2 页是摘要，第 3–10 页保留了[前期实验](experiments/2026-12/)的循迹故障恢复、激光建图、定位和三目标停车验收。
+
+[报告复算脚本与数据](tidescout/报告复算/)涵盖九条有向边、风险权重扫描、转角路径代价和时间与净距的权衡。
 
 ## 12 月复验
 
