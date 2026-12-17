@@ -1,0 +1,208 @@
+[INFO] [launch]: All log files can be found below $HOME/.ros/log/2026-12-17-15-46-33-020045-guest-41925
+[INFO] [launch]: Default logging verbosity is set to INFO
+[INFO] [controller_server-1]: process started with pid [41936]
+[INFO] [smoother_server-2]: process started with pid [41938]
+[INFO] [planner_server-3]: process started with pid [41940]
+[INFO] [behavior_server-4]: process started with pid [41942]
+[INFO] [bt_navigator-5]: process started with pid [41944]
+[INFO] [waypoint_follower-6]: process started with pid [41946]
+[INFO] [velocity_smoother-7]: process started with pid [41948]
+[INFO] [lifecycle_manager-8]: process started with pid [41950]
+[smoother_server-2] [INFO] [1797493594.332618082] [navigation.smoother_server]: 
+[smoother_server-2] 	smoother_server lifecycle node launched. 
+[smoother_server-2] 	Waiting on external lifecycle transitions to activate
+[smoother_server-2] 	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[smoother_server-2] [INFO] [1797493594.363865055] [navigation.smoother_server]: Creating smoother server
+[waypoint_follower-6] [INFO] [1797493594.608552610] [navigation.waypoint_follower]: 
+[waypoint_follower-6] 	waypoint_follower lifecycle node launched. 
+[waypoint_follower-6] 	Waiting on external lifecycle transitions to activate
+[waypoint_follower-6] 	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[waypoint_follower-6] [INFO] [1797493594.612266676] [navigation.waypoint_follower]: Creating
+[velocity_smoother-7] [INFO] [1797493594.627816041] [navigation.velocity_smoother]: 
+[velocity_smoother-7] 	velocity_smoother lifecycle node launched. 
+[velocity_smoother-7] 	Waiting on external lifecycle transitions to activate
+[velocity_smoother-7] 	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[behavior_server-4] [INFO] [1797493594.652644719] [navigation.behavior_server]: 
+[behavior_server-4] 	behavior_server lifecycle node launched. 
+[behavior_server-4] 	Waiting on external lifecycle transitions to activate
+[behavior_server-4] 	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[lifecycle_manager-8] [INFO] [1797493594.745306766] [navigation.lifecycle_manager_navigation]: Creating
+[controller_server-1] [INFO] [1797493594.748839427] [navigation.controller_server]: 
+[controller_server-1] 	controller_server lifecycle node launched. 
+[controller_server-1] 	Waiting on external lifecycle transitions to activate
+[controller_server-1] 	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[lifecycle_manager-8] [INFO] [1797493594.811150667] [navigation.lifecycle_manager_navigation]: [34m[1mCreating and initializing lifecycle service clients[0m[0m
+[controller_server-1] [INFO] [1797493594.841384047] [navigation.controller_server]: Creating controller server
+[bt_navigator-5] [INFO] [1797493594.862152520] [navigation.bt_navigator]: 
+[bt_navigator-5] 	bt_navigator lifecycle node launched. 
+[bt_navigator-5] 	Waiting on external lifecycle transitions to activate
+[bt_navigator-5] 	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[bt_navigator-5] [INFO] [1797493594.862452955] [navigation.bt_navigator]: Creating
+[planner_server-3] [INFO] [1797493594.951244928] [navigation.planner_server]: 
+[planner_server-3] 	planner_server lifecycle node launched. 
+[planner_server-3] 	Waiting on external lifecycle transitions to activate
+[planner_server-3] 	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[planner_server-3] [INFO] [1797493594.966334683] [navigation.planner_server]: Creating
+[controller_server-1] [INFO] [1797493595.261932574] [navigation.local_costmap.local_costmap]: 
+[controller_server-1] 	local_costmap lifecycle node launched. 
+[controller_server-1] 	Waiting on external lifecycle transitions to activate
+[controller_server-1] 	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[controller_server-1] [INFO] [1797493595.267589622] [navigation.local_costmap.local_costmap]: Creating Costmap
+[lifecycle_manager-8] [INFO] [1797493595.268581896] [navigation.lifecycle_manager_navigation]: [34m[1mStarting managed nodes bringup...[0m[0m
+[lifecycle_manager-8] [INFO] [1797493595.268671922] [navigation.lifecycle_manager_navigation]: [34m[1mConfiguring controller_server[0m[0m
+[controller_server-1] [INFO] [1797493595.307050551] [navigation.controller_server]: Configuring controller interface
+[controller_server-1] [INFO] [1797493595.307205117] [navigation.controller_server]: getting goal checker plugins..
+[controller_server-1] [INFO] [1797493595.307252845] [navigation.controller_server]: Controller frequency set to 20.0000Hz
+[controller_server-1] [INFO] [1797493595.307283432] [navigation.local_costmap.local_costmap]: Configuring
+[controller_server-1] [INFO] [1797493595.364071775] [navigation.local_costmap.local_costmap]: Using plugin "voxel_layer"
+[planner_server-3] [INFO] [1797493595.417129190] [navigation.global_costmap.global_costmap]: 
+[planner_server-3] 	global_costmap lifecycle node launched. 
+[planner_server-3] 	Waiting on external lifecycle transitions to activate
+[planner_server-3] 	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[controller_server-1] [INFO] [1797493595.422989454] [navigation.local_costmap.local_costmap]: Subscribed to Topics: scan
+[planner_server-3] [INFO] [1797493595.426144757] [navigation.global_costmap.global_costmap]: Creating Costmap
+[controller_server-1] [INFO] [1797493595.471569602] [navigation.local_costmap.local_costmap]: Initialized plugin "voxel_layer"
+[controller_server-1] [INFO] [1797493595.471637358] [navigation.local_costmap.local_costmap]: Using plugin "inflation_layer"
+[controller_server-1] [INFO] [1797493595.481468121] [navigation.local_costmap.local_costmap]: Initialized plugin "inflation_layer"
+[controller_server-1] [INFO] [1797493595.573967241] [navigation.controller_server]: Created progress_checker : progress_checker of type nav2_controller::SimpleProgressChecker
+[controller_server-1] [INFO] [1797493595.585655108] [navigation.controller_server]: Created goal checker : general_goal_checker of type nav2_controller::SimpleGoalChecker
+[controller_server-1] [INFO] [1797493595.595295610] [navigation.controller_server]: Controller Server has general_goal_checker  goal checkers available.
+[controller_server-1] [INFO] [1797493595.602591478] [navigation.controller_server]: Created controller : FollowPath of type nav2_regulated_pure_pursuit_controller::RegulatedPurePursuitController
+[controller_server-1] [INFO] [1797493595.643364945] [navigation.controller_server]: Controller Server has FollowPath  controllers available.
+[lifecycle_manager-8] [INFO] [1797493595.720202732] [navigation.lifecycle_manager_navigation]: [34m[1mConfiguring smoother_server[0m[0m
+[smoother_server-2] [INFO] [1797493595.720909689] [navigation.smoother_server]: Configuring smoother server
+[smoother_server-2] [INFO] [1797493595.800054551] [navigation.smoother_server]: Created smoother : simple_smoother of type nav2_smoother::SimpleSmoother
+[smoother_server-2] [INFO] [1797493595.801914450] [navigation.smoother_server]: Smoother Server has simple_smoother  smoothers available.
+[lifecycle_manager-8] [INFO] [1797493595.861875668] [navigation.lifecycle_manager_navigation]: [34m[1mConfiguring planner_server[0m[0m
+[planner_server-3] [INFO] [1797493595.864062982] [navigation.planner_server]: Configuring
+[planner_server-3] [INFO] [1797493595.864123774] [navigation.global_costmap.global_costmap]: Configuring
+[planner_server-3] [INFO] [1797493595.934697231] [navigation.global_costmap.global_costmap]: Using plugin "static_layer"
+[planner_server-3] [INFO] [1797493595.960438618] [navigation.global_costmap.global_costmap]: Subscribing to the map topic (/map) with transient local durability
+[planner_server-3] [INFO] [1797493595.972319933] [navigation.global_costmap.global_costmap]: Initialized plugin "static_layer"
+[planner_server-3] [INFO] [1797493595.972371408] [navigation.global_costmap.global_costmap]: Using plugin "obstacle_layer"
+[planner_server-3] [INFO] [1797493595.984998732] [navigation.global_costmap.global_costmap]: Subscribed to Topics: scan
+[planner_server-3] [INFO] [1797493596.032897993] [navigation.global_costmap.global_costmap]: Initialized plugin "obstacle_layer"
+[planner_server-3] [INFO] [1797493596.033157422] [navigation.global_costmap.global_costmap]: Using plugin "inflation_layer"
+[planner_server-3] [INFO] [1797493596.049367570] [navigation.global_costmap.global_costmap]: Initialized plugin "inflation_layer"
+[planner_server-3] [INFO] [1797493596.138017979] [navigation.global_costmap.global_costmap]: StaticLayer: Resizing costmap to 320 X 200 at 0.050000 m/pix
+[planner_server-3] [INFO] [1797493596.138275726] [navigation.planner_server]: Created global planner plugin GridBased of type nav2_navfn_planner/NavfnPlanner
+[planner_server-3] [INFO] [1797493596.138339474] [navigation.planner_server]: Configuring plugin GridBased of type NavfnPlanner
+[planner_server-3] [INFO] [1797493596.139103666] [navigation.planner_server]: Planner Server has GridBased  planners available.
+[lifecycle_manager-8] [INFO] [1797493596.274610259] [navigation.lifecycle_manager_navigation]: [34m[1mConfiguring behavior_server[0m[0m
+[behavior_server-4] [INFO] [1797493596.279239818] [navigation.behavior_server]: Configuring
+[behavior_server-4] [INFO] [1797493596.407693863] [navigation.behavior_server]: Creating behavior plugin spin of type nav2_behaviors/Spin
+[behavior_server-4] [INFO] [1797493596.410529855] [navigation.behavior_server]: Configuring spin
+[behavior_server-4] [INFO] [1797493596.482150622] [navigation.behavior_server]: Creating behavior plugin backup of type nav2_behaviors/BackUp
+[behavior_server-4] [INFO] [1797493596.487014604] [navigation.behavior_server]: Configuring backup
+[behavior_server-4] [INFO] [1797493596.538401483] [navigation.behavior_server]: Creating behavior plugin drive_on_heading of type nav2_behaviors/DriveOnHeading
+[behavior_server-4] [INFO] [1797493596.547936872] [navigation.behavior_server]: Configuring drive_on_heading
+[behavior_server-4] [INFO] [1797493596.588700301] [navigation.behavior_server]: Creating behavior plugin assisted_teleop of type nav2_behaviors/AssistedTeleop
+[behavior_server-4] [INFO] [1797493596.599490710] [navigation.behavior_server]: Configuring assisted_teleop
+[behavior_server-4] [INFO] [1797493596.683707633] [navigation.behavior_server]: Creating behavior plugin wait of type nav2_behaviors/Wait
+[behavior_server-4] [INFO] [1797493596.690870605] [navigation.behavior_server]: Configuring wait
+[lifecycle_manager-8] [INFO] [1797493596.740809287] [navigation.lifecycle_manager_navigation]: [34m[1mConfiguring bt_navigator[0m[0m
+[bt_navigator-5] [INFO] [1797493596.741526192] [navigation.bt_navigator]: Configuring
+[lifecycle_manager-8] [INFO] [1797493597.567747234] [navigation.lifecycle_manager_navigation]: [34m[1mConfiguring waypoint_follower[0m[0m
+[waypoint_follower-6] [INFO] [1797493597.570093091] [navigation.waypoint_follower]: Configuring
+[waypoint_follower-6] [INFO] [1797493597.701986801] [navigation.waypoint_follower]: Created waypoint_task_executor : wait_at_waypoint of type nav2_waypoint_follower::WaitAtWaypoint
+[lifecycle_manager-8] [INFO] [1797493597.709122262] [navigation.lifecycle_manager_navigation]: [34m[1mConfiguring velocity_smoother[0m[0m
+[velocity_smoother-7] [INFO] [1797493597.711001907] [navigation.velocity_smoother]: Configuring velocity smoother
+[lifecycle_manager-8] [INFO] [1797493597.749751015] [navigation.lifecycle_manager_navigation]: [34m[1mActivating controller_server[0m[0m
+[controller_server-1] [INFO] [1797493597.750485363] [navigation.controller_server]: Activating
+[controller_server-1] [INFO] [1797493597.750547989] [navigation.local_costmap.local_costmap]: Activating
+[controller_server-1] [INFO] [1797493597.750566573] [navigation.local_costmap.local_costmap]: Checking transform
+[controller_server-1] [INFO] [1797493597.751074392] [navigation.local_costmap.local_costmap]: start
+[controller_server-1] [INFO] [1797493597.956622019] [navigation.controller_server]: Activating controller: FollowPath of type regulated_pure_pursuit_controller::RegulatedPurePursuitController
+[controller_server-1] [INFO] [1797493597.956733936] [navigation.controller_server]: Creating bond (controller_server) to lifecycle manager.
+[lifecycle_manager-8] [INFO] [1797493598.092208190] [navigation.lifecycle_manager_navigation]: Server controller_server connected with bond.
+[lifecycle_manager-8] [INFO] [1797493598.092343730] [navigation.lifecycle_manager_navigation]: [34m[1mActivating smoother_server[0m[0m
+[smoother_server-2] [INFO] [1797493598.093129463] [navigation.smoother_server]: Activating
+[smoother_server-2] [INFO] [1797493598.093201125] [navigation.smoother_server]: Creating bond (smoother_server) to lifecycle manager.
+[lifecycle_manager-8] [INFO] [1797493598.219803729] [navigation.lifecycle_manager_navigation]: Server smoother_server connected with bond.
+[lifecycle_manager-8] [INFO] [1797493598.219889437] [navigation.lifecycle_manager_navigation]: [34m[1mActivating planner_server[0m[0m
+[planner_server-3] [INFO] [1797493598.223203695] [navigation.planner_server]: Activating
+[planner_server-3] [INFO] [1797493598.223280446] [navigation.global_costmap.global_costmap]: Activating
+[planner_server-3] [INFO] [1797493598.223306114] [navigation.global_costmap.global_costmap]: Checking transform
+[planner_server-3] [INFO] [1797493598.223410757] [navigation.global_costmap.global_costmap]: Timed out waiting for transform from base_footprint to map to become available, tf error: Lookup would require extrapolation into the past.  Requested time 23.150000 but the earliest data is at time 23.400000, when looking up transform from frame [base_footprint] to frame [map]
+[planner_server-3] [INFO] [1797493598.724147482] [navigation.global_costmap.global_costmap]: Timed out waiting for transform from base_footprint to map to become available, tf error: Lookup would require extrapolation into the past.  Requested time 23.350000 but the earliest data is at time 23.400000, when looking up transform from frame [base_footprint] to frame [map]
+[planner_server-3] [INFO] [1797493599.225040034] [navigation.global_costmap.global_costmap]: start
+[planner_server-3] [INFO] [1797493600.289718547] [navigation.planner_server]: Activating plugin GridBased of type NavfnPlanner
+[planner_server-3] [INFO] [1797493600.304507252] [navigation.planner_server]: Creating bond (planner_server) to lifecycle manager.
+[lifecycle_manager-8] [INFO] [1797493600.439775638] [navigation.lifecycle_manager_navigation]: Server planner_server connected with bond.
+[lifecycle_manager-8] [INFO] [1797493600.439863030] [navigation.lifecycle_manager_navigation]: [34m[1mActivating behavior_server[0m[0m
+[behavior_server-4] [INFO] [1797493600.442255363] [navigation.behavior_server]: Activating
+[behavior_server-4] [INFO] [1797493600.442304133] [navigation.behavior_server]: Activating spin
+[behavior_server-4] [INFO] [1797493600.442324181] [navigation.behavior_server]: Activating backup
+[behavior_server-4] [INFO] [1797493600.442337886] [navigation.behavior_server]: Activating drive_on_heading
+[behavior_server-4] [INFO] [1797493600.442352042] [navigation.behavior_server]: Activating assisted_teleop
+[behavior_server-4] [INFO] [1797493600.442365477] [navigation.behavior_server]: Activating wait
+[behavior_server-4] [INFO] [1797493600.442383310] [navigation.behavior_server]: Creating bond (behavior_server) to lifecycle manager.
+[lifecycle_manager-8] [INFO] [1797493600.574946966] [navigation.lifecycle_manager_navigation]: Server behavior_server connected with bond.
+[lifecycle_manager-8] [INFO] [1797493600.575021654] [navigation.lifecycle_manager_navigation]: [34m[1mActivating bt_navigator[0m[0m
+[bt_navigator-5] [INFO] [1797493600.576432893] [navigation.bt_navigator]: Activating
+[bt_navigator-5] [INFO] [1797493601.330759459] [navigation.bt_navigator]: Creating bond (bt_navigator) to lifecycle manager.
+[lifecycle_manager-8] [INFO] [1797493601.471712062] [navigation.lifecycle_manager_navigation]: Server bt_navigator connected with bond.
+[lifecycle_manager-8] [INFO] [1797493601.471796288] [navigation.lifecycle_manager_navigation]: [34m[1mActivating waypoint_follower[0m[0m
+[waypoint_follower-6] [INFO] [1797493601.472510018] [navigation.waypoint_follower]: Activating
+[waypoint_follower-6] [INFO] [1797493601.472586660] [navigation.waypoint_follower]: Creating bond (waypoint_follower) to lifecycle manager.
+[lifecycle_manager-8] [INFO] [1797493601.611937110] [navigation.lifecycle_manager_navigation]: Server waypoint_follower connected with bond.
+[lifecycle_manager-8] [INFO] [1797493601.612013792] [navigation.lifecycle_manager_navigation]: [34m[1mActivating velocity_smoother[0m[0m
+[velocity_smoother-7] [INFO] [1797493601.612619863] [navigation.velocity_smoother]: Activating
+[velocity_smoother-7] [INFO] [1797493601.612729285] [navigation.velocity_smoother]: Creating bond (velocity_smoother) to lifecycle manager.
+[lifecycle_manager-8] [INFO] [1797493601.754581382] [navigation.lifecycle_manager_navigation]: Server velocity_smoother connected with bond.
+[lifecycle_manager-8] [INFO] [1797493601.754650930] [navigation.lifecycle_manager_navigation]: [34m[1mManaged nodes are active[0m[0m
+[lifecycle_manager-8] [INFO] [1797493601.754667832] [navigation.lifecycle_manager_navigation]: [34m[1mCreating bond timer...[0m[0m
+[controller_server-1] [INFO] [1797493644.356136202] [navigation.controller_server]: Received a goal, begin computing control effort.
+[controller_server-1] [INFO] [1797493741.166353122] [navigation.controller_server]: Reached the goal!
+[controller_server-1] [INFO] [1797493754.624330344] [navigation.controller_server]: Received a goal, begin computing control effort.
+[controller_server-1] [INFO] [1797493916.682505135] [navigation.controller_server]: Reached the goal!
+[controller_server-1] [INFO] [1797493930.414271971] [navigation.controller_server]: Received a goal, begin computing control effort.
+[controller_server-1] [WARN] [1797494017.066360365] [navigation.controller_server]: RegulatedPurePursuitController detected collision ahead!
+[controller_server-1] [WARN] [1797494017.965548174] [navigation.controller_server]: RegulatedPurePursuitController detected collision ahead!
+[controller_server-1] [WARN] [1797494018.015656681] [navigation.controller_server]: RegulatedPurePursuitController detected collision ahead!
+[controller_server-1] [WARN] [1797494018.065362519] [navigation.controller_server]: RegulatedPurePursuitController detected collision ahead!
+[controller_server-1] [WARN] [1797494018.116591594] [navigation.controller_server]: RegulatedPurePursuitController detected collision ahead!
+[controller_server-1] [WARN] [1797494018.167294409] [navigation.controller_server]: RegulatedPurePursuitController detected collision ahead!
+[controller_server-1] [WARN] [1797494018.215329306] [navigation.controller_server]: RegulatedPurePursuitController detected collision ahead!
+[controller_server-1] [WARN] [1797494018.265243763] [navigation.controller_server]: RegulatedPurePursuitController detected collision ahead!
+[controller_server-1] [WARN] [1797494018.315043175] [navigation.controller_server]: RegulatedPurePursuitController detected collision ahead!
+[controller_server-1] [WARN] [1797494018.365370050] [navigation.controller_server]: RegulatedPurePursuitController detected collision ahead!
+[controller_server-1] [WARN] [1797494018.423568311] [navigation.controller_server]: RegulatedPurePursuitController detected collision ahead!
+[controller_server-1] [WARN] [1797494018.465984797] [navigation.controller_server]: RegulatedPurePursuitController detected collision ahead!
+[controller_server-1] [WARN] [1797494018.518657359] [navigation.controller_server]: RegulatedPurePursuitController detected collision ahead!
+[controller_server-1] [WARN] [1797494018.565635218] [navigation.controller_server]: RegulatedPurePursuitController detected collision ahead!
+[controller_server-1] [WARN] [1797494018.619657323] [navigation.controller_server]: RegulatedPurePursuitController detected collision ahead!
+[controller_server-1] [WARN] [1797494018.665907928] [navigation.controller_server]: RegulatedPurePursuitController detected collision ahead!
+[controller_server-1] [WARN] [1797494018.715336981] [navigation.controller_server]: RegulatedPurePursuitController detected collision ahead!
+[controller_server-1] [WARN] [1797494018.765262729] [navigation.controller_server]: RegulatedPurePursuitController detected collision ahead!
+[controller_server-1] [WARN] [1797494018.815045922] [navigation.controller_server]: RegulatedPurePursuitController detected collision ahead!
+[controller_server-1] [WARN] [1797494019.368007680] [navigation.controller_server]: RegulatedPurePursuitController detected collision ahead!
+[controller_server-1] [WARN] [1797494019.416228194] [navigation.controller_server]: RegulatedPurePursuitController detected collision ahead!
+[controller_server-1] [WARN] [1797494019.465974929] [navigation.controller_server]: RegulatedPurePursuitController detected collision ahead!
+[controller_server-1] [WARN] [1797494019.516084420] [navigation.controller_server]: RegulatedPurePursuitController detected collision ahead!
+[controller_server-1] [WARN] [1797494019.565594886] [navigation.controller_server]: RegulatedPurePursuitController detected collision ahead!
+[controller_server-1] [WARN] [1797494019.619343602] [navigation.controller_server]: RegulatedPurePursuitController detected collision ahead!
+[controller_server-1] [WARN] [1797494019.665061106] [navigation.controller_server]: RegulatedPurePursuitController detected collision ahead!
+[controller_server-1] [WARN] [1797494019.715373064] [navigation.controller_server]: RegulatedPurePursuitController detected collision ahead!
+[controller_server-1] [WARN] [1797494019.764878250] [navigation.controller_server]: RegulatedPurePursuitController detected collision ahead!
+[controller_server-1] [WARN] [1797494019.815288060] [navigation.controller_server]: RegulatedPurePursuitController detected collision ahead!
+[controller_server-1] [WARN] [1797494019.868896566] [navigation.controller_server]: RegulatedPurePursuitController detected collision ahead!
+[controller_server-1] [WARN] [1797494019.914965439] [navigation.controller_server]: RegulatedPurePursuitController detected collision ahead!
+[controller_server-1] [WARN] [1797494019.965845349] [navigation.controller_server]: RegulatedPurePursuitController detected collision ahead!
+[controller_server-1] [WARN] [1797494020.916531169] [navigation.controller_server]: RegulatedPurePursuitController detected collision ahead!
+[controller_server-1] [WARN] [1797494020.968970619] [navigation.controller_server]: RegulatedPurePursuitController detected collision ahead!
+[controller_server-1] [WARN] [1797494021.015874472] [navigation.controller_server]: RegulatedPurePursuitController detected collision ahead!
+[controller_server-1] [WARN] [1797494021.066703145] [navigation.controller_server]: RegulatedPurePursuitController detected collision ahead!
+[controller_server-1] [WARN] [1797494021.667421231] [navigation.controller_server]: RegulatedPurePursuitController detected collision ahead!
+[controller_server-1] [WARN] [1797494021.718019784] [navigation.controller_server]: RegulatedPurePursuitController detected collision ahead!
+[controller_server-1] [WARN] [1797494021.765324826] [navigation.controller_server]: RegulatedPurePursuitController detected collision ahead!
+[controller_server-1] [WARN] [1797494021.815663615] [navigation.controller_server]: RegulatedPurePursuitController detected collision ahead!
+[controller_server-1] [WARN] [1797494021.865097190] [navigation.controller_server]: RegulatedPurePursuitController detected collision ahead!
+[controller_server-1] [WARN] [1797494021.916557538] [navigation.controller_server]: RegulatedPurePursuitController detected collision ahead!
+[controller_server-1] [WARN] [1797494021.965111084] [navigation.controller_server]: RegulatedPurePursuitController detected collision ahead!
+[controller_server-1] [WARN] [1797494022.015229163] [navigation.controller_server]: RegulatedPurePursuitController detected collision ahead!
+[controller_server-1] [WARN] [1797494022.068007096] [navigation.controller_server]: RegulatedPurePursuitController detected collision ahead!
+[controller_server-1] [WARN] [1797494022.119505015] [navigation.controller_server]: RegulatedPurePursuitController detected collision ahead!
+[controller_server-1] [WARN] [1797494023.065545355] [navigation.controller_server]: RegulatedPurePursuitController detected collision ahead!
+[controller_server-1] [WARN] [1797494023.120677863] [navigation.controller_server]: RegulatedPurePursuitController detected collision ahead!
+[controller_server-1] [INFO] [1797494114.669908576] [navigation.controller_server]: Reached the goal!

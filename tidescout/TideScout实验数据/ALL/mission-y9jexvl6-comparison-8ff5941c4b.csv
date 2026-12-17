@@ -1,0 +1,2 @@
+﻿batch,mode,fault,planner,started,order,status,confirmed,wall_total_s,nav_sim_s,path_m,min_laser_gap_m,linear_total_variation_mps,predicted_J,limit_counts
+mission-y9jexvl6,all,mission,astar,1797499367.2661543,CAB,PASS,3,995.9121741790004,299.495,29.4086,0.20743331570482476,2.70886,31.99608006338967,"{""missing"": 12, ""rotate"": 6407, ""request"": 330, ""curvature"": 80, ""uncertainty"": 9936, ""clearance"": 1567}"

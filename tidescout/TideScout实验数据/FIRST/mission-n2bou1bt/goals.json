@@ -1,0 +1,29 @@
+[
+  {
+    "number": 1,
+    "region": "A",
+    "map_x_m": 7.0,
+    "map_y_m": 0.0,
+    "yaw_rad": 0.0,
+    "wall_timeout_s": 480,
+    "channel": 0
+  },
+  {
+    "number": 2,
+    "region": "B",
+    "map_x_m": 11.0,
+    "map_y_m": 6.5,
+    "yaw_rad": 1.5707963267948966,
+    "wall_timeout_s": 480,
+    "channel": 1
+  },
+  {
+    "number": 3,
+    "region": "C",
+    "map_x_m": 0.0,
+    "map_y_m": 5.8,
+    "yaw_rad": 3.141592653589793,
+    "wall_timeout_s": 480,
+    "channel": 2
+  }
+]

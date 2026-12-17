@@ -1,0 +1,5 @@
+﻿batch,mode,fault,planner,started,order,status,confirmed,wall_total_s,nav_sim_s,path_m,min_laser_gap_m,linear_total_variation_mps,predicted_J,limit_counts
+mission-7q3dwxzr,base,mission,nav2,1797484838.8228087,ABC,PASS,3,527.819812545,154.13,28.4198,0.15356355247498238,2.4108,,"{""baseline"": 9787}"
+mission-edkmxyx5,speed,mission,nav2,1797485982.5060263,ABC,PASS,3,1053.1427736560001,248.297,28.6085,0.18593271576736775,2.78856,,"{""missing"": 18, ""request"": 580, ""uncertainty"": 12019, ""rotate"": 4562, ""localization_stop"": 368, ""curvature"": 26, ""clearance"": 2608}"
+mission-n2bou1bt,first,mission,nav2,1797488452.5104132,ABC,PASS,3,787.6230909349997,234.952,28.6164,0.1595090324707859,2.28445,32.15778752041188,"{""missing"": 13, ""request"": 454, ""uncertainty"": 9461, ""rotate"": 3709, ""clearance"": 1251, ""curvature"": 18}"
+mission-uevr2r7s,order,mission,nav2,1797487473.8790078,ABC,PASS,3,659.451852698,156.794,28.5852,0.14890975167483667,2.69235,32.15778752041188,"{""baseline"": 12090}"

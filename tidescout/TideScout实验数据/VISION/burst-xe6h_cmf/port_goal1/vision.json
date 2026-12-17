@@ -1,0 +1,127 @@
+{
+  "expected": "A",
+  "gray": false,
+  "passed": true,
+  "frames": [
+    {
+      "state": "no_panel",
+      "area": 0.0,
+      "streak": 0,
+      "stamp_ns": 86200000000
+    },
+    {
+      "state": "no_panel",
+      "area": 0.0,
+      "streak": 0,
+      "stamp_ns": 86300000000
+    },
+    {
+      "state": "no_panel",
+      "area": 0.0,
+      "streak": 0,
+      "stamp_ns": 86400000000
+    },
+    {
+      "state": "no_panel",
+      "area": 0.0,
+      "streak": 0,
+      "stamp_ns": 86500000000
+    },
+    {
+      "state": "no_panel",
+      "area": 0.0,
+      "streak": 0,
+      "stamp_ns": 86600000000
+    },
+    {
+      "state": "no_panel",
+      "area": 0.0,
+      "streak": 0,
+      "stamp_ns": 86700000000
+    },
+    {
+      "state": "no_panel",
+      "area": 0.0,
+      "streak": 0,
+      "stamp_ns": 86800000000
+    },
+    {
+      "state": "no_panel",
+      "area": 0.0,
+      "streak": 0,
+      "stamp_ns": 86900000000
+    },
+    {
+      "state": "no_panel",
+      "area": 0.0,
+      "streak": 0,
+      "stamp_ns": 87000000000
+    },
+    {
+      "state": "no_panel",
+      "area": 0.0,
+      "streak": 0,
+      "stamp_ns": 87100000000
+    },
+    {
+      "state": "confirm",
+      "stamp_ns": 87200000000,
+      "area": 0.4419921875,
+      "offset": -0.050000000000000044,
+      "confidence": 0.975,
+      "sharp": 1.0,
+      "compact": 1.0,
+      "stable": 1.0,
+      "central": 0.9375,
+      "streak": 1
+    },
+    {
+      "state": "confirm",
+      "stamp_ns": 87300000000,
+      "area": 0.4419921875,
+      "offset": -0.050000000000000044,
+      "confidence": 0.975,
+      "sharp": 1.0,
+      "compact": 1.0,
+      "stable": 1.0,
+      "central": 0.9375,
+      "streak": 2
+    },
+    {
+      "state": "confirm",
+      "stamp_ns": 87400000000,
+      "area": 0.4419921875,
+      "offset": -0.050000000000000044,
+      "confidence": 0.975,
+      "sharp": 1.0,
+      "compact": 1.0,
+      "stable": 1.0,
+      "central": 0.9375,
+      "streak": 3
+    },
+    {
+      "state": "confirm",
+      "stamp_ns": 87500000000,
+      "area": 0.4419921875,
+      "offset": -0.050000000000000044,
+      "confidence": 0.975,
+      "sharp": 1.0,
+      "compact": 1.0,
+      "stable": 1.0,
+      "central": 0.9375,
+      "streak": 4
+    },
+    {
+      "state": "confirm",
+      "stamp_ns": 87600000000,
+      "area": 0.4419921875,
+      "offset": -0.050000000000000044,
+      "confidence": 0.975,
+      "sharp": 1.0,
+      "compact": 1.0,
+      "stable": 1.0,
+      "central": 0.9375,
+      "streak": 5
+    }
+  ]
+}

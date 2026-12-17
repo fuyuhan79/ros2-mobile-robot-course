@@ -1,0 +1,67 @@
+{
+  "expected": "B",
+  "gray": false,
+  "passed": true,
+  "frames": [
+    {
+      "state": "confirm",
+      "stamp_ns": 364300000000,
+      "area": 0.5815364583333333,
+      "offset": -0.1333419629662801,
+      "confidence": 0.9978743478743478,
+      "sharp": 1.0,
+      "compact": 0.9914973914973915,
+      "stable": 1.0,
+      "central": 1.0,
+      "streak": 1
+    },
+    {
+      "state": "confirm",
+      "stamp_ns": 364400000000,
+      "area": 0.5815364583333333,
+      "offset": -0.1333419629662801,
+      "confidence": 0.9978743478743478,
+      "sharp": 1.0,
+      "compact": 0.9914973914973915,
+      "stable": 1.0,
+      "central": 1.0,
+      "streak": 2
+    },
+    {
+      "state": "confirm",
+      "stamp_ns": 364500000000,
+      "area": 0.5815364583333333,
+      "offset": -0.1333419629662801,
+      "confidence": 0.9978743478743478,
+      "sharp": 1.0,
+      "compact": 0.9914973914973915,
+      "stable": 1.0,
+      "central": 1.0,
+      "streak": 3
+    },
+    {
+      "state": "confirm",
+      "stamp_ns": 364600000000,
+      "area": 0.5815364583333333,
+      "offset": -0.1333419629662801,
+      "confidence": 0.9978743478743478,
+      "sharp": 1.0,
+      "compact": 0.9914973914973915,
+      "stable": 1.0,
+      "central": 1.0,
+      "streak": 4
+    },
+    {
+      "state": "confirm",
+      "stamp_ns": 364700000000,
+      "area": 0.5815364583333333,
+      "offset": -0.1333419629662801,
+      "confidence": 0.9978743478743478,
+      "sharp": 1.0,
+      "compact": 0.9914973914973915,
+      "stable": 1.0,
+      "central": 1.0,
+      "streak": 5
+    }
+  ]
+}

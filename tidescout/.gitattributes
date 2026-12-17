@@ -1,0 +1,7 @@
+*.sh text eol=lf
+*.py text eol=lf
+TideScout实验数据/** -text
+*.csv -text
+*.pgm binary
+*.ppm binary
+*.mp4 binary

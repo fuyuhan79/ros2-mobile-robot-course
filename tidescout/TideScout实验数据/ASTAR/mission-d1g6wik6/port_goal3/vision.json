@@ -1,0 +1,139 @@
+{
+  "expected": "C",
+  "gray": false,
+  "passed": true,
+  "frames": [
+    {
+      "stamp_ns": 195300000000,
+      "now_ns": 0,
+      "fresh": false,
+      "rgb_fraction": [
+        0.0,
+        0.0,
+        0.8273364485981308
+      ],
+      "streak": 0
+    },
+    {
+      "stamp_ns": 195400000000,
+      "now_ns": 0,
+      "fresh": false,
+      "rgb_fraction": [
+        0.0,
+        0.0,
+        0.8273364485981308
+      ],
+      "streak": 0
+    },
+    {
+      "stamp_ns": 195500000000,
+      "now_ns": 0,
+      "fresh": false,
+      "rgb_fraction": [
+        0.0,
+        0.0,
+        0.8273364485981308
+      ],
+      "streak": 0
+    },
+    {
+      "stamp_ns": 195600000000,
+      "now_ns": 0,
+      "fresh": false,
+      "rgb_fraction": [
+        0.0,
+        0.0,
+        0.8273364485981308
+      ],
+      "streak": 0
+    },
+    {
+      "stamp_ns": 195700000000,
+      "now_ns": 0,
+      "fresh": false,
+      "rgb_fraction": [
+        0.0,
+        0.0,
+        0.8273364485981308
+      ],
+      "streak": 0
+    },
+    {
+      "stamp_ns": 195800000000,
+      "now_ns": 0,
+      "fresh": false,
+      "rgb_fraction": [
+        0.0,
+        0.0,
+        0.8273364485981308
+      ],
+      "streak": 0
+    },
+    {
+      "stamp_ns": 195900000000,
+      "now_ns": 0,
+      "fresh": false,
+      "rgb_fraction": [
+        0.0,
+        0.0,
+        0.8273364485981308
+      ],
+      "streak": 0
+    },
+    {
+      "stamp_ns": 196000000000,
+      "now_ns": 196023000000,
+      "fresh": true,
+      "rgb_fraction": [
+        0.0,
+        0.0,
+        0.8273364485981308
+      ],
+      "streak": 1
+    },
+    {
+      "stamp_ns": 196100000000,
+      "now_ns": 196112000000,
+      "fresh": true,
+      "rgb_fraction": [
+        0.0,
+        0.0,
+        0.8273364485981308
+      ],
+      "streak": 2
+    },
+    {
+      "stamp_ns": 196200000000,
+      "now_ns": 196234000000,
+      "fresh": true,
+      "rgb_fraction": [
+        0.0,
+        0.0,
+        0.8273364485981308
+      ],
+      "streak": 3
+    },
+    {
+      "stamp_ns": 196300000000,
+      "now_ns": 196316000000,
+      "fresh": true,
+      "rgb_fraction": [
+        0.0,
+        0.0,
+        0.8273364485981308
+      ],
+      "streak": 4
+    },
+    {
+      "stamp_ns": 196400000000,
+      "now_ns": 196412000000,
+      "fresh": true,
+      "rgb_fraction": [
+        0.0,
+        0.0,
+        0.8273364485981308
+      ],
+      "streak": 5
+    }
+  ]
+}

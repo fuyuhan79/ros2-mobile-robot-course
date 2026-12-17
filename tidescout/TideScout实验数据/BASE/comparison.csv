@@ -1,0 +1,2 @@
+﻿batch,mode,fault,planner,started,order,status,confirmed,wall_total_s,nav_sim_s,path_m,min_laser_gap_m,linear_total_variation_mps,predicted_J,limit_counts
+mission-7q3dwxzr,base,mission,nav2,1797484838.8228087,ABC,PASS,3,527.819812545,154.13,28.4198,0.15356355247498238,2.4108,,"{""baseline"": 9787}"

@@ -1,0 +1,57 @@
+{
+  "expected": "A",
+  "gray": false,
+  "passed": true,
+  "frames": [
+    {
+      "state": "offset",
+      "stamp_ns": 229600000000,
+      "area": 0.46651041666666665,
+      "offset": 0.284981020430948,
+      "confidence": 0.9734269953339046,
+      "sharp": 1.0,
+      "compact": 0.9839883551673945,
+      "stable": 1.0,
+      "central": 0.9435747663551401,
+      "streak": 0
+    },
+    {
+      "state": "offset",
+      "stamp_ns": 229700000000,
+      "area": 0.46651041666666665,
+      "offset": 0.284981020430948,
+      "confidence": 0.9734269953339046,
+      "sharp": 1.0,
+      "compact": 0.9839883551673945,
+      "stable": 1.0,
+      "central": 0.9435747663551401,
+      "streak": 0
+    },
+    {
+      "state": "offset",
+      "stamp_ns": 229800000000,
+      "area": 0.46651041666666665,
+      "offset": 0.284981020430948,
+      "confidence": 0.9734269953339046,
+      "sharp": 1.0,
+      "compact": 0.9839883551673945,
+      "stable": 1.0,
+      "central": 0.9435747663551401,
+      "streak": 0
+    },
+    {
+      "state": "offset",
+      "stamp_ns": 229900000000,
+      "area": 0.46651041666666665,
+      "offset": 0.284981020430948,
+      "confidence": 0.9734269953339046,
+      "sharp": 1.0,
+      "compact": 0.9839883551673945,
+      "stable": 1.0,
+      "central": 0.9435747663551401,
+      "streak": 0
+    }
+  ],
+  "delta_rad": -0.16,
+  "spin_ok": true
+}

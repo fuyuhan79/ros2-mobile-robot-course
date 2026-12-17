@@ -1,12 +1,19 @@
 # ROS 2 移动机器人课程项目
 
-我在 Ubuntu 22.04、ROS 2 Humble 和 Gazebo Fortress 中做了两组实验。一组在蓝线赛道上测试遮挡和停帧后的停车与恢复。另一组手动采集激光建立地图，再用这张地图定位和导航。双海龟绘制心形的脚本和实验报告放在 `turtlesim`。
+我在 Ubuntu 22.04、ROS 2 Humble 和 Gazebo Fortress 中完成了循迹、建图导航和港区巡检实验。蓝线赛道实验测试遮挡和停帧后的停车与恢复。建图导航实验用激光采集地图，再加载地图定位。港区巡检车在三个站点停车并识别标志。双海龟绘制心形的脚本和实验报告放在 `turtlesim`。
 
 | 目录 | 内容 |
 | --- | --- |
+| [tidescout](tidescout/) | 港区巡检车、四项算法对照、报告、数据和录屏 |
 | [navigation](navigation) | ROS 2 功能包、自建地图、AMCL/Nav2 配置、目标及实测记录 |
 | [vision](vision) | 循迹控制功能包、停帧与遮挡曲线、六次故障恢复整圈结果 |
 | [turtlesim](turtlesim) | 双海龟协同绘制心形的脚本与实验报告 |
+
+## 12 月 17 日港区巡检
+
+[巡检报告 PDF](tidescout/report/TideScout实验报告.pdf)　[Word](tidescout/report/TideScout实验报告.docx)　[65 秒演示](tidescout/videos/TideScout巡检演示.mp4)　[完整录屏目录](tidescout/videos/)　[代码与实验数据](tidescout/)
+
+联合复测按 C → A → B 完成三站巡检，最小激光净距为 20.74 cm，导航仿真时间为 299.50 s。
 
 ## 综合实验报告
 

@@ -1,0 +1,97 @@
+{
+  "expected": "C",
+  "gray": false,
+  "passed": true,
+  "frames": [
+    {
+      "state": "stale",
+      "streak": 0,
+      "stamp_ns": 223500000000
+    },
+    {
+      "state": "stale",
+      "streak": 0,
+      "stamp_ns": 223600000000
+    },
+    {
+      "state": "stale",
+      "streak": 0,
+      "stamp_ns": 223700000000
+    },
+    {
+      "state": "stale",
+      "streak": 0,
+      "stamp_ns": 223800000000
+    },
+    {
+      "state": "stale",
+      "streak": 0,
+      "stamp_ns": 223900000000
+    },
+    {
+      "state": "stale",
+      "streak": 0,
+      "stamp_ns": 224000000000
+    },
+    {
+      "state": "confirm",
+      "stamp_ns": 224100000000,
+      "area": 0.2904296875,
+      "offset": -0.14329718672943292,
+      "confidence": 0.9263527451847852,
+      "sharp": 1.0,
+      "compact": 0.9704577097111033,
+      "stable": 1.0,
+      "central": 0.8343457943925233,
+      "streak": 1
+    },
+    {
+      "state": "confirm",
+      "stamp_ns": 224200000000,
+      "area": 0.2904296875,
+      "offset": -0.14329718672943292,
+      "confidence": 0.9263527451847852,
+      "sharp": 1.0,
+      "compact": 0.9704577097111033,
+      "stable": 1.0,
+      "central": 0.8343457943925233,
+      "streak": 2
+    },
+    {
+      "state": "confirm",
+      "stamp_ns": 224300000000,
+      "area": 0.2904296875,
+      "offset": -0.14329718672943292,
+      "confidence": 0.9263527451847852,
+      "sharp": 1.0,
+      "compact": 0.9704577097111033,
+      "stable": 1.0,
+      "central": 0.8343457943925233,
+      "streak": 3
+    },
+    {
+      "state": "confirm",
+      "stamp_ns": 224400000000,
+      "area": 0.2904296875,
+      "offset": -0.14329718672943292,
+      "confidence": 0.9263527451847852,
+      "sharp": 1.0,
+      "compact": 0.9704577097111033,
+      "stable": 1.0,
+      "central": 0.8343457943925233,
+      "streak": 4
+    },
+    {
+      "state": "confirm",
+      "stamp_ns": 224500000000,
+      "area": 0.2904296875,
+      "offset": -0.14329718672943292,
+      "confidence": 0.9263527451847852,
+      "sharp": 1.0,
+      "compact": 0.9704577097111033,
+      "stable": 1.0,
+      "central": 0.8343457943925233,
+      "streak": 5
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+﻿实验,目标,文件,帧数,过期,无标志,偏离,重试,确认,末帧连续数,末帧偏移,末帧置信度,纠偏指令弧度,旋转成功,含重试最终通过,来源
+视觉V1,A,vision.json,58,0,0,0,58,0,0,0.24496464653023065,0.8527684482087229,,,False,VISION\mission-7zk398t1\port_goal1
+视觉V2,A,vision.json,5,0,0,0,0,5,5,-0.09172046165884196,0.9752586608895021,,,True,VISION\mission-wi1vyl4e\port_goal1
+视觉V2,B,vision.json,5,1,0,4,0,0,0,0.2844595405794781,0.9936328034706695,-0.16,True,True,VISION\mission-wi1vyl4e\port_goal2
+视觉V2,B,retry.json,5,0,0,0,0,5,5,-0.025000000000000022,1.0,,,True,VISION\mission-wi1vyl4e\port_goal2
+视觉V2,C,vision.json,7,2,0,0,0,5,5,-0.15293868139375988,0.9226120816317182,,,True,VISION\mission-wi1vyl4e\port_goal3
+短时灰屏,A,vision.json,15,0,10,0,0,5,5,-0.050000000000000044,0.975,,,True,VISION\burst-xe6h_cmf\port_goal1
+短时灰屏,B,vision.json,5,0,0,0,0,5,5,-0.1438522148497734,0.9971475424981523,,,True,VISION\burst-xe6h_cmf\port_goal2
+短时灰屏,C,vision.json,11,6,0,0,0,5,5,-0.14329718672943292,0.9263527451847852,,,True,VISION\burst-xe6h_cmf\port_goal3
+持续灰屏,A,vision.json,62,0,62,0,0,0,0,,,,,False,VISION\gray-a04hzof2\port_goal1
+联合首轮,C,vision.json,5,0,0,0,0,5,5,-0.007438696505868259,0.9323836439106244,,,True,ALL\mission-7qg9a2vj\port_goal1
+联合改进,C,vision.json,12,7,0,0,0,5,5,-0.12564998049245713,0.9307190439399876,,,True,ALL\mission-y9jexvl6\port_goal1
+联合改进,A,vision.json,8,3,0,0,0,5,5,-0.13193029490616615,0.9636432649476129,,,True,ALL\mission-y9jexvl6\port_goal2
+联合改进,B,vision.json,5,0,0,0,0,5,5,-0.1333419629662801,0.9978743478743478,,,True,ALL\mission-y9jexvl6\port_goal3
+A单点纠偏,A,vision.json,4,0,0,4,0,0,0,0.284981020430948,0.9734269953339046,-0.16,True,True,VISION_CORRECTION\check-A-p4t7diwe
+A单点纠偏,A,retry.json,5,0,0,0,0,5,5,-0.1426046925520449,0.9768329499174783,,,True,VISION_CORRECTION\check-A-p4t7diwe

@@ -1,0 +1,379 @@
+{
+  "expected": "A",
+  "gray": true,
+  "passed": false,
+  "frames": [
+    {
+      "state": "no_panel",
+      "area": 0.0,
+      "streak": 0,
+      "stamp_ns": 71600000000
+    },
+    {
+      "state": "no_panel",
+      "area": 0.0,
+      "streak": 0,
+      "stamp_ns": 71700000000
+    },
+    {
+      "state": "no_panel",
+      "area": 0.0,
+      "streak": 0,
+      "stamp_ns": 71800000000
+    },
+    {
+      "state": "no_panel",
+      "area": 0.0,
+      "streak": 0,
+      "stamp_ns": 71900000000
+    },
+    {
+      "state": "no_panel",
+      "area": 0.0,
+      "streak": 0,
+      "stamp_ns": 72000000000
+    },
+    {
+      "state": "no_panel",
+      "area": 0.0,
+      "streak": 0,
+      "stamp_ns": 72100000000
+    },
+    {
+      "state": "no_panel",
+      "area": 0.0,
+      "streak": 0,
+      "stamp_ns": 72200000000
+    },
+    {
+      "state": "no_panel",
+      "area": 0.0,
+      "streak": 0,
+      "stamp_ns": 72300000000
+    },
+    {
+      "state": "no_panel",
+      "area": 0.0,
+      "streak": 0,
+      "stamp_ns": 72400000000
+    },
+    {
+      "state": "no_panel",
+      "area": 0.0,
+      "streak": 0,
+      "stamp_ns": 72500000000
+    },
+    {
+      "state": "no_panel",
+      "area": 0.0,
+      "streak": 0,
+      "stamp_ns": 72600000000
+    },
+    {
+      "state": "no_panel",
+      "area": 0.0,
+      "streak": 0,
+      "stamp_ns": 72700000000
+    },
+    {
+      "state": "no_panel",
+      "area": 0.0,
+      "streak": 0,
+      "stamp_ns": 72800000000
+    },
+    {
+      "state": "no_panel",
+      "area": 0.0,
+      "streak": 0,
+      "stamp_ns": 72900000000
+    },
+    {
+      "state": "no_panel",
+      "area": 0.0,
+      "streak": 0,
+      "stamp_ns": 73000000000
+    },
+    {
+      "state": "no_panel",
+      "area": 0.0,
+      "streak": 0,
+      "stamp_ns": 73100000000
+    },
+    {
+      "state": "no_panel",
+      "area": 0.0,
+      "streak": 0,
+      "stamp_ns": 73200000000
+    },
+    {
+      "state": "no_panel",
+      "area": 0.0,
+      "streak": 0,
+      "stamp_ns": 73300000000
+    },
+    {
+      "state": "no_panel",
+      "area": 0.0,
+      "streak": 0,
+      "stamp_ns": 73400000000
+    },
+    {
+      "state": "no_panel",
+      "area": 0.0,
+      "streak": 0,
+      "stamp_ns": 73500000000
+    },
+    {
+      "state": "no_panel",
+      "area": 0.0,
+      "streak": 0,
+      "stamp_ns": 73600000000
+    },
+    {
+      "state": "no_panel",
+      "area": 0.0,
+      "streak": 0,
+      "stamp_ns": 73700000000
+    },
+    {
+      "state": "no_panel",
+      "area": 0.0,
+      "streak": 0,
+      "stamp_ns": 73800000000
+    },
+    {
+      "state": "no_panel",
+      "area": 0.0,
+      "streak": 0,
+      "stamp_ns": 73900000000
+    },
+    {
+      "state": "no_panel",
+      "area": 0.0,
+      "streak": 0,
+      "stamp_ns": 74000000000
+    },
+    {
+      "state": "no_panel",
+      "area": 0.0,
+      "streak": 0,
+      "stamp_ns": 74100000000
+    },
+    {
+      "state": "no_panel",
+      "area": 0.0,
+      "streak": 0,
+      "stamp_ns": 74200000000
+    },
+    {
+      "state": "no_panel",
+      "area": 0.0,
+      "streak": 0,
+      "stamp_ns": 74300000000
+    },
+    {
+      "state": "no_panel",
+      "area": 0.0,
+      "streak": 0,
+      "stamp_ns": 74400000000
+    },
+    {
+      "state": "no_panel",
+      "area": 0.0,
+      "streak": 0,
+      "stamp_ns": 74500000000
+    },
+    {
+      "state": "no_panel",
+      "area": 0.0,
+      "streak": 0,
+      "stamp_ns": 74600000000
+    },
+    {
+      "state": "no_panel",
+      "area": 0.0,
+      "streak": 0,
+      "stamp_ns": 74700000000
+    },
+    {
+      "state": "no_panel",
+      "area": 0.0,
+      "streak": 0,
+      "stamp_ns": 74800000000
+    },
+    {
+      "state": "no_panel",
+      "area": 0.0,
+      "streak": 0,
+      "stamp_ns": 74900000000
+    },
+    {
+      "state": "no_panel",
+      "area": 0.0,
+      "streak": 0,
+      "stamp_ns": 75000000000
+    },
+    {
+      "state": "no_panel",
+      "area": 0.0,
+      "streak": 0,
+      "stamp_ns": 75100000000
+    },
+    {
+      "state": "no_panel",
+      "area": 0.0,
+      "streak": 0,
+      "stamp_ns": 75200000000
+    },
+    {
+      "state": "no_panel",
+      "area": 0.0,
+      "streak": 0,
+      "stamp_ns": 75300000000
+    },
+    {
+      "state": "no_panel",
+      "area": 0.0,
+      "streak": 0,
+      "stamp_ns": 75400000000
+    },
+    {
+      "state": "no_panel",
+      "area": 0.0,
+      "streak": 0,
+      "stamp_ns": 75500000000
+    },
+    {
+      "state": "no_panel",
+      "area": 0.0,
+      "streak": 0,
+      "stamp_ns": 75600000000
+    },
+    {
+      "state": "no_panel",
+      "area": 0.0,
+      "streak": 0,
+      "stamp_ns": 75700000000
+    },
+    {
+      "state": "no_panel",
+      "area": 0.0,
+      "streak": 0,
+      "stamp_ns": 75800000000
+    },
+    {
+      "state": "no_panel",
+      "area": 0.0,
+      "streak": 0,
+      "stamp_ns": 75900000000
+    },
+    {
+      "state": "no_panel",
+      "area": 0.0,
+      "streak": 0,
+      "stamp_ns": 76000000000
+    },
+    {
+      "state": "no_panel",
+      "area": 0.0,
+      "streak": 0,
+      "stamp_ns": 76100000000
+    },
+    {
+      "state": "no_panel",
+      "area": 0.0,
+      "streak": 0,
+      "stamp_ns": 76200000000
+    },
+    {
+      "state": "no_panel",
+      "area": 0.0,
+      "streak": 0,
+      "stamp_ns": 76300000000
+    },
+    {
+      "state": "no_panel",
+      "area": 0.0,
+      "streak": 0,
+      "stamp_ns": 76400000000
+    },
+    {
+      "state": "no_panel",
+      "area": 0.0,
+      "streak": 0,
+      "stamp_ns": 76500000000
+    },
+    {
+      "state": "no_panel",
+      "area": 0.0,
+      "streak": 0,
+      "stamp_ns": 76600000000
+    },
+    {
+      "state": "no_panel",
+      "area": 0.0,
+      "streak": 0,
+      "stamp_ns": 76700000000
+    },
+    {
+      "state": "no_panel",
+      "area": 0.0,
+      "streak": 0,
+      "stamp_ns": 76800000000
+    },
+    {
+      "state": "no_panel",
+      "area": 0.0,
+      "streak": 0,
+      "stamp_ns": 76900000000
+    },
+    {
+      "state": "no_panel",
+      "area": 0.0,
+      "streak": 0,
+      "stamp_ns": 77000000000
+    },
+    {
+      "state": "no_panel",
+      "area": 0.0,
+      "streak": 0,
+      "stamp_ns": 77100000000
+    },
+    {
+      "state": "no_panel",
+      "area": 0.0,
+      "streak": 0,
+      "stamp_ns": 77200000000
+    },
+    {
+      "state": "no_panel",
+      "area": 0.0,
+      "streak": 0,
+      "stamp_ns": 77300000000
+    },
+    {
+      "state": "no_panel",
+      "area": 0.0,
+      "streak": 0,
+      "stamp_ns": 77400000000
+    },
+    {
+      "state": "no_panel",
+      "area": 0.0,
+      "streak": 0,
+      "stamp_ns": 77500000000
+    },
+    {
+      "state": "no_panel",
+      "area": 0.0,
+      "streak": 0,
+      "stamp_ns": 77600000000
+    },
+    {
+      "state": "no_panel",
+      "area": 0.0,
+      "streak": 0,
+      "stamp_ns": 77700000000
+    }
+  ]
+}
