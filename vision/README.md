@@ -2,14 +2,6 @@
 
 [综合报告](../experiments/2026-12/final-report.pdf)第 6–7 页用两组试验回答不同的问题。27 个短窗口用于比较三种控制模式的停车反应。六轮整圈用于检查加入可信度保护后，车能否在故障解除后恢复行驶并回到起点。
 
-## 课程原版与两步改动
-
-![灰度遮挡与停帧期间的平均行驶路程和停稳次数](results/fault-windows.png)
-
-[18 次故障测试记录](results/fault-windows.csv)对应综合报告第 4 页。2026 年 11 月 16 日的 27 个短窗口中，另有 9 个正常行驶窗口。按故障类型和控制模式分组，每组 3 次。图中条长取故障期间车体累计路程（`fault_displacement_m`）的均值，停稳次数统计 `safe_stop_during_fault` 为 True 的轮次。
-
-课程原版（original）在两种故障下都没有停车。加上超时保护（guarded）后，停帧时能停车，灰度遮挡时仍能收到新帧。加入蓝线可信度判断（guarded_confidence）后，遮挡期间的平均行驶路程从原版的 1.28 m 降至 0.11 m。
-
 ## 准备环境
 
 使用 Ubuntu 22.04 桌面、ROS 2 Humble 和 Gazebo Fortress。在已配置 ROS 软件源的环境中，从仓库根目录进入 `vision`。用同一个终端完成以下步骤。
