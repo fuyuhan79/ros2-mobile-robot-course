@@ -9,17 +9,13 @@
 | [vision](vision) | 循迹控制功能包、停帧与遮挡曲线、六次故障恢复整圈结果 |
 | [turtlesim](turtlesim) | 双海龟协同绘制心形的脚本与实验报告 |
 
-## 12 月 17 日港区巡检
+## 港区巡检车自主导航与视觉核验
 
-[巡检报告 PDF](tidescout/report/TideScout实验报告.pdf)　[Word](tidescout/report/TideScout实验报告.docx)　[65 秒演示](tidescout/videos/TideScout巡检演示.mp4)　[完整录屏目录](tidescout/videos/)　[代码与实验数据](tidescout/)
+[综合实验报告 PDF（21 页）](experiments/2026-12/final-report.pdf) · [可编辑 Word](experiments/2026-12/final-report.docx) · [65 秒演示](tidescout/videos/TideScout巡检演示.mp4) · [15 段实验录屏](tidescout/videos/) · [代码与实验数据](tidescout/)
 
-联合复测按 C → A → B 完成三站巡检，最小激光净距为 20.74 cm，导航仿真时间为 299.50 s。
+第 8–19 页记录港区三站巡检。联合复测按 C → A → B 完成三站核验，最小激光净距为 20.74 cm，导航仿真时间为 299.495 s。第 20 页列出 17 次任务和录屏编号，第 21 页给出运行命令和源码索引。
 
-## 综合实验报告
-
-[最终版 PDF（20 页）](experiments/2026-12/final-report.pdf) · [可编辑 Word](experiments/2026-12/final-report.docx) · [实验截图、录屏与数据](experiments/2026-12/)
-
-第 4–7 页分析视觉循迹与故障恢复，第 8–15 页记录激光建图、定位和导航验收，第 17–20 页列出实验资料、速度通路及复现命令。
+第 2–7 页保留了[前期实验](experiments/2026-12/)的循迹故障恢复、激光建图、定位和三目标停车验收。
 
 ## 12 月复验
 

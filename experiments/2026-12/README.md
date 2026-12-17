@@ -1,6 +1,6 @@
-# ROS 2 视觉循迹和自主导航复验
+# 港区巡检车综合报告与前期导航复验
 
-[综合实验报告 PDF（20 页）](final-report.pdf) · [Word 版](final-report.docx)
+[综合实验报告 PDF（21 页）](final-report.pdf) · [Word 版](final-report.docx) · [港区巡检数据](../../tidescout/) · [全部巡检录屏](../../tidescout/videos/)
 
 [六页复验简报](report.pdf) · [导航六次执行记录](navigation.csv) · [视觉故障六轮数据](vision-2026-11-21.csv)
 
@@ -39,14 +39,14 @@
 
 ## 原始截图和录屏索引
 
-下表页码对应 20 页综合报告。文件名沿用采集编号，便于对照 [导航结果表](navigation.csv) 的记录目录名。截图中的终端输出有时包含上一轮结果，核对时以命令读取的目录为准。
+下表页码对应 21 页综合报告。文件名沿用采集编号，便于对照 [导航结果表](navigation.csv) 的记录目录名。截图中的终端输出有时包含上一轮结果，核对时以命令读取的目录为准。
 
 | 综合报告 | 实验记录 | 对应材料 |
 | --- | --- | --- |
-| 第 5 页 | 原版循迹与车载视野 | [赛道俯视图](evidence/38.png) · [车载图像](evidence/36.png) · [RViz 录屏 GIF](evidence/35.gif) |
-| 第 9 页 | 11 月地图边界核验 | [北墙修复前后对照](../../navigation/results/slam_north_wall_before_after.png) |
-| 第 14 页 | 西南首次达标 | [smoke_goal1](evidence/14.png) |
-| 第 14 页 | 东北两次执行 | [smoke_goal2](evidence/18.png) · [retry1_goal2](evidence/21.png) |
-| 第 14 页 | 西北前两次超时 | [smoke_goal3 和 retry1_goal3](evidence/28.png) · [取消错误与后续重试](evidence/31.png) |
-| 第 15 页 | 西北第二次重试达标 | [终点画面](evidence/30.png) · [retry2_goal3](evidence/32.png) |
-| 第 18–19 页 | 导航速度通路 | [节点全图](../../navigation/results/rqt_graph.png) · [话题重映射](../../navigation/src/course_navigation/launch/nav2_velocity_route.launch.py) |
+| 第 3 页 | 原版循迹与车载视野 | [赛道俯视图](evidence/38.png) · [车载图像](evidence/36.png) · [RViz 录屏 GIF](evidence/35.gif) |
+| 第 6 页 | 11 月地图边界核验 | [北墙修复前后对照](../../navigation/results/slam_north_wall_before_after.png) |
+| 第 7 页 | 西南首次达标 | [smoke_goal1](evidence/14.png) |
+| 第 7 页 | 东北两次执行 | [smoke_goal2](evidence/18.png) · [retry1_goal2](evidence/21.png) |
+| 第 7 页 | 西北前两次超时 | [smoke_goal3 和 retry1_goal3](evidence/28.png) · [取消错误与后续重试](evidence/31.png) |
+| 第 7 页 | 西北第二次重试达标 | [终点画面](evidence/30.png) · [retry2_goal3](evidence/32.png) |
+| 第 9 页 | 导航速度通路 | [节点全图](../../navigation/results/rqt_graph.png) · [话题重映射](../../navigation/src/course_navigation/launch/nav2_velocity_route.launch.py) |

@@ -2,7 +2,7 @@
 
 巡检车从原点出发，依次寻找箱区的红牌、装卸区的绿牌和罐区的蓝牌。各站车头朝向不同，选路线时还要考虑到站转向。到站停稳后，相机连续五帧确认目标，程序才下发下一站。
 
-[实验报告 PDF](report/TideScout实验报告.pdf)　[可编辑 Word](report/TideScout实验报告.docx)　[65 秒演示](videos/TideScout巡检演示.mp4)　[15 段实验录屏](videos/)　[分段讲解](videos/分段讲解词.txt)
+[港区巡检综合报告 PDF](../experiments/2026-12/final-report.pdf)　[可编辑 Word](../experiments/2026-12/final-report.docx)　[65 秒演示](videos/TideScout巡检演示.mp4)　[15 段实验录屏](videos/)　[分段讲解](videos/分段讲解词.txt)
 
 ## 先看两次联合实验
 
