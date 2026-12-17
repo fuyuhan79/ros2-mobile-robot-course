@@ -16,4 +16,4 @@
 
 [导航启动文件](launch/nav2_velocity_route.launch.py)把控制器和恢复行为的输出都接到 `/navigation/cmd_vel_nav`。速度平滑器把结果发到 `/navigation/cmd_vel`，[仲裁器](course_navigation/velocity_arbiter.py)支持手动、导航和视觉三路输入。本次导航只切换手动和导航两路，底盘接收 `/cmd_vel`。因此，只看控制器的输出，无法判断底盘是否收到了同样的指令。
 
-[验收脚本](../../tools/run_goal.py)在收尾时切回 `manual`，再检查速度指令和里程计。运行结束后查到 `manual`，只能说明查询时的状态。速度通路见[综合报告](../../../experiments/2026-12/final-report.pdf)第 18–20 页，实际命令见[复跑说明](../../results/continuation.md)。
+[验收脚本](../../tools/run_goal.py)在收尾时切回 `manual`，再检查速度指令和里程计。运行结束后查到 `manual`，只能说明查询时的状态。速度通路见[综合报告](../../../experiments/2026-12/final-report.pdf)第 14 页图 9，实际命令见[复跑说明](../../results/continuation.md)。
